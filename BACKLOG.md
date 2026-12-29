@@ -1,6 +1,6 @@
 # NorCal Hiking Map — Product Backlog
 
-Ideas parked after shipping **v1.1 (50 curated trails)** so the project stays focused and ships in clean, testable releases.
+Ideas parked after shipping **v1.1 (50 curated trails)
 
 ## v1.2 — Interactive Tools & Theme
 - **Dark Mode toggle:** Switch between light and sleek dark map themes (and remember the user's choice in browser storage).
