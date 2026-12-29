@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An interactive map of quieter, off-the-beaten-path Northern California hikes, with filters for elevation, crowds, access, wildlife, and content creation. Built by William Stalls.">
+  <title>NorCal Hiking Map | William Stalls</title>
+  <!-- Leaflet is a free mapping library. The CDN serves its ready-to-use files. -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d4d3d'/%3E%3Cpath d='M10 48 27 18l11 18 6-9 11 21z' fill='white'/%3E%3C/svg%3E">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="Trail filters and details">
+      <header class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="24" height="24"><path d="M3 25 12 9l6 10 4-6 7 12H3Z" fill="currentColor"/></svg>
+        </div>
+        <div>
+          <p class="eyebrow">Bay Area to Northern California</p>
+          <h1>NorCal Hiking Map</h1>
+        </div>
+      </header>
+
+      <!-- List view: filters and trail cards -->
+      <section id="browse-view" aria-label="Browse trails">
+        <div class="intro-row">
+          <p>Discover quieter, off-the-beaten-path hikes across Northern California.</p>
+          <button type="button" class="button secondary share-button">Copy Shareable Link</button>
+        </div>
+
+        <details class="filters" id="filters-panel" open>
+          <summary>
+            <span>Filters <span id="filter-count" class="count-badge" hidden>0</span></span>
+            <span class="summary-hint">Show / hide</span>
+          </summary>
+
+          <div class="filters-body">
+            <fieldset>
+              <legend>Region</legend>
+              <div class="pills" id="region-filter">
+                <button type="button" class="pill" data-value="">All</button>
+                <button type="button" class="pill" data-value="East Bay Hills">East Bay Hills</button>
+                <button type="button" class="pill" data-value="Bay Area">Bay Area</button>
+                <button type="button" class="pill" data-value="Coastal">Coastal</button>
+                <button type="button" class="pill" data-value="NorCal">NorCal</button>
+              </div>
+            </fieldset>
+
+            <div class="filter-field">
+              <div class="label-row">
+                <label for="elevation-filter">Max elevation gain</label>
+                <output id="elevation-output" for="elevation-filter">Any</output>
+              </div>
+              <input type="range" id="elevation-filter" min="300" max="1500" step="100" value="1500">
+              <div class="range-labels" aria-hidden="true"><span>300 ft</span><span>Any</span></div>
+            </div>
+
+            <fieldset>
+              <legend>Activity / crowd level</legend>
+              <div class="segmented" id="crowd-filter">
+                <button type="button" data-value="">All</button>
+                <button type="button" data-value="low">Low</button>
+                <button type="button" data-value="moderate">Moderate</button>
+                <button type="button" data-value="busy">Busy</button>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Getting there from downtown Oakland</legend>
+              <div class="segmented" id="access-filter">
+                <button type="button" data-value="">All</button>
+                <button type="button" data-value="walk">Walk</button>
+                <button type="button" data-value="bike">Bike</button>
+                <button type="button" data-value="drive">Drive</button>
+              </div>
+            </fieldset>
+
+            <div class="filter-grid">
+              <div class="filter-field">
+                <label for="content-filter" title="Personal 1–5 score based on views, shade, poison oak risk, trail length, and access.">Min. content score <span class="info" aria-hidden="true">ⓘ</span></label>
+                <select id="content-filter" aria-describedby="content-rubric-note" title="Personal 1–5 score based on views, shade, poison oak risk, trail length, and access.">
+                  <option value="">Any score</option>
+                  <option value="1">1+ · Limited</option>
+                  <option value="2">2+ · Some potential</option>
+                  <option value="3">3+ · Good</option>
+                  <option value="4">4+ · Very good</option>
+                  <option value="5">5 · Ideal</option>
+                </select>
+              </div>
+              <div class="filter-field">
+                <label for="wildlife-filter">Wildlife</label>
+                <!-- Options are added by app.js from trails.json. -->
+                <select id="wildlife-filter">
+                  <option value="">Any wildlife</option>
+                </select>
+              </div>
+            </div>
+
+            <p class="small-note" id="content-rubric-note">Content scores: 5 = great views, lots of shade, low poison oak risk, and 3–5 miles; 3 = partial shade and changing views.</p>
+            <details class="rubric">
+              <summary>How content scores work</summary>
+              <dl class="rubric-list"></dl>
+            </details>
+
+            <button type="button" class="button ghost reset-button" id="reset-filters">Reset Filters</button>
+          </div>
+        </details>
+
+        <div class="results-heading">
+          <h2 id="results-count" aria-live="polite">Loading trails…</h2>
+          <span>Main route stats</span>
+        </div>
+        <div id="trail-list" class="trail-list"></div>
+      </section>
+
+      <!-- Detail view: filled in by app.js when a trail is selected -->
+      <section id="detail-view" aria-label="Trail details" hidden></section>
+
+      <div id="share-fallback" class="share-fallback" hidden>
+        <label for="share-input">Copy this link:</label>
+        <input id="share-input" type="text" readonly>
+      </div>
+      <p id="status" class="sr-only" role="status" aria-live="polite"></p>
+
+      <footer class="sidebar-footer">
+        <p>A project by <strong>William Stalls</strong></p>
+        <p>Trail lines are simplified and for planning only. Check the official park page for current conditions.</p>
+      </footer>
+    </aside>
+
+    <main class="map-area">
+      <div id="map" role="region" aria-label="Interactive map of hiking trails"></div>
+      <div class="map-legend" id="map-legend" aria-label="Map legend"></div>
+      <div id="map-error" class="map-error" hidden></div>
+    </main>
+  </div>
+  <noscript><p class="noscript">This map needs JavaScript to load and filter trails.</p></noscript>
+</body>
+</html>
