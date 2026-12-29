@@ -1,11 +1,1412 @@
 [
   {
+    "id": "lake-merritt",
+    "name": "Lake Merritt Shoreline Loop",
+    "region": "Warm Up / Local Parks",
+    "lat": 37.79989,
+    "lng": -122.25766,
+    "distance_miles": 3.7,
+    "trail_type": "loop",
+    "one_way_miles": 1.85,
+    "elevation_gain_ft": 90,
+    "crowd_level": "busy",
+    "access_mode": [
+      "walk",
+      "bike",
+      "drive"
+    ],
+    "access_notes": "An easy walk or bike ride from downtown Oakland, starting on the south side of the lake. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "Easy waterfront walk with birds, city skyline views, and changing light on the lake. A short walk from downtown Oakland, but it is busy and shade is uneven.",
+    "wildlife": [
+      "Canada geese",
+      "great blue herons",
+      "cormorants",
+      "egrets"
+    ],
+    "trees": [
+      "Coast Live Oak",
+      "California Buckeye",
+      "Coast Redwood",
+      "California Sycamore",
+      "Eucalyptus"
+    ],
+    "hazards": [
+      "Watch for traffic and bicycles at street crossings and shared paths",
+      "Visit during park hours; some paths are poorly lit after dark",
+      "Keep a safe distance from water edges; bring a layer for wind and fog",
+      "Seasonal mussel quarantine: California's annual quarantine usually runs May 1–October 31; check CDPH for current or extended advisories"
+    ],
+    "routes": [
+      {
+        "name": "Lake Merritt Shoreline Loop",
+        "miles": 3.7,
+        "color": "#2563eb",
+        "notes": "Loop along paths within Lake Merritt.",
+        "type": "loop",
+        "trail_type": "loop",
+        "one_way_miles": 1.85,
+        "path": [
+          [37.79989, -122.25766],
+          [37.80016, -122.25663],
+          [37.8002, -122.2551],
+          [37.79984, -122.25486],
+          [37.79994, -122.25494],
+          [37.80031, -122.25439],
+          [37.80047, -122.25467],
+          [37.80078, -122.25451],
+          [37.80215, -122.25444],
+          [37.80274, -122.25399],
+          [37.80262, -122.25375],
+          [37.80386, -122.25304],
+          [37.80418, -122.25103],
+          [37.80445, -122.25128],
+          [37.80471, -122.25095],
+          [37.80527, -122.25066],
+          [37.80553, -122.25072],
+          [37.80685, -122.25033],
+          [37.8074, -122.25],
+          [37.80764, -122.24964],
+          [37.80841, -122.24958],
+          [37.80865, -122.2501],
+          [37.80824, -122.25079],
+          [37.80814, -122.25152],
+          [37.8071, -122.25305],
+          [37.80717, -122.25528],
+          [37.80694, -122.25598],
+          [37.80715, -122.25628],
+          [37.80669, -122.2566],
+          [37.80694, -122.25704],
+          [37.80669, -122.2566],
+          [37.80614, -122.25691],
+          [37.80552, -122.25756],
+          [37.80502, -122.25838],
+          [37.80592, -122.25834],
+          [37.80575, -122.2581],
+          [37.80591, -122.25796],
+          [37.80582, -122.25815],
+          [37.80601, -122.25864],
+          [37.80639, -122.25881],
+          [37.80685, -122.25933],
+          [37.80731, -122.25901],
+          [37.80741, -122.2594],
+          [37.80687, -122.25987],
+          [37.80658, -122.25994],
+          [37.80717, -122.26041],
+          [37.80729, -122.26013],
+          [37.80773, -122.26032],
+          [37.80807, -122.26119],
+          [37.80958, -122.26089],
+          [37.81055, -122.2611],
+          [37.81049, -122.26076],
+          [37.81058, -122.26072],
+          [37.81067, -122.26184],
+          [37.81045, -122.26217],
+          [37.80934, -122.26259],
+          [37.80823, -122.26336],
+          [37.80791, -122.26333],
+          [37.80745, -122.26355],
+          [37.8053, -122.26219],
+          [37.80456, -122.2611],
+          [37.80419, -122.26081],
+          [37.8039, -122.26087],
+          [37.80361, -122.26122],
+          [37.80272, -122.26172],
+          [37.80214, -122.26179],
+          [37.80137, -122.26154],
+          [37.80079, -122.26175],
+          [37.79986, -122.26171],
+          [37.79946, -122.26151],
+          [37.7993, -122.26163],
+          [37.7986, -122.25984],
+          [37.79865, -122.2591],
+          [37.79846, -122.25935],
+          [37.79855, -122.25913],
+          [37.79839, -122.25894],
+          [37.79879, -122.25876],
+          [37.79885, -122.25901],
+          [37.79914, -122.25877],
+          [37.79989, -122.25766]
+        ]
+      }
+    ],
+    "external_link": "https://www.oaklandca.gov/Community/Parks-Facilities/Parks/Lakeside-Park"
+  },
+  {
+    "id": "dimond-canyon",
+    "name": "Dimond Canyon / Sausal Creek – Old Cañon Trail & Dimond Canyon Trail",
+    "region": "Warm Up / Local Parks",
+    "lat": 37.80751,
+    "lng": -122.2158,
+    "distance_miles": 1.8,
+    "trail_type": "out-and-back",
+    "one_way_miles": 0.9,
+    "elevation_gain_ft": 270,
+    "crowd_level": "low",
+    "access_mode": [
+      "walk",
+      "bike",
+      "drive"
+    ],
+    "access_notes": "About a 3-mile walk from downtown Oakland, partly uphill. A short bike ride or drive is easier if I want to save energy for the hike. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "A shaded canyon tucked into Oakland, with creek scenes, bridges, and redwood close-ups. Good for nature footage, though there is no big summit view.",
+    "wildlife": [
+      "banana slugs",
+      "raccoons",
+      "song sparrows",
+      "deer"
+    ],
+    "trees": [
+      "Coast Live Oak",
+      "California Buckeye",
+      "Coast Redwood",
+      "California Bay Laurel",
+      "White Alder"
+    ],
+    "hazards": [
+      "Poison oak along woodland and creek edges — stay on the trail",
+      "Ticks in grass and leaf litter — check yourself after hiking",
+      "Muddy, slippery trails after rain"
+    ],
+    "routes": [
+      {
+        "name": "Old Cañon Trail & Dimond Canyon Trail",
+        "miles": 1.8,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Old Cañon Trail, Dimond Canyon Trail, Towhee Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 0.9,
+        "path": [
+          [37.80751, -122.2158],
+          [37.80939, -122.21546],
+          [37.81144, -122.21405],
+          [37.8106, -122.21505],
+          [37.81201, -122.21435],
+          [37.81299, -122.21307],
+          [37.8138, -122.21331],
+          [37.8164, -122.21208]
+        ]
+      },
+      {
+        "name": "Alternative: Dimond Canyon Trail & Towhee Trail",
+        "miles": 0.9,
+        "color": "#9333ea",
+        "notes": "Out-and-back along Dimond Canyon Trail, Towhee Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 0.45,
+        "path": [
+          [37.80751, -122.2158],
+          [37.80939, -122.21546],
+          [37.81087, -122.21407],
+          [37.81144, -122.21405],
+          [37.81089, -122.21429],
+          [37.81054, -122.21505],
+          [37.81126, -122.21444]
+        ]
+      }
+    ],
+    "external_link": "https://www.oaklandca.gov/Community/Parks-Facilities/Parks"
+  },
+  {
+    "id": "mosswood",
+    "name": "Mosswood Park – Park Loop",
+    "region": "Warm Up / Local Parks",
+    "lat": 37.82284,
+    "lng": -122.25982,
+    "distance_miles": 0.5,
+    "trail_type": "loop",
+    "one_way_miles": 0.25,
+    "elevation_gain_ft": 100,
+    "crowd_level": "moderate",
+    "access_mode": [
+      "walk",
+      "bike",
+      "drive"
+    ],
+    "access_notes": "Roughly 1.5 miles north of downtown Oakland; an easy urban walk or bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 2,
+    "content_notes": "A short neighborhood warm-up near Temescal Creek, with mature trees and open lawns. Useful when I only have a little time, but too short and urban for a full hike.",
+    "wildlife": [
+      "scrub jays",
+      "squirrels",
+      "Anna's hummingbirds"
+    ],
+    "trees": [
+      "California Buckeye",
+      "Coast Live Oak",
+      "California Black Walnut",
+      "Coast Redwood",
+      "Willow"
+    ],
+    "hazards": [
+      "Watch for traffic and bicycles at street crossings and shared paths",
+      "Visit during park hours; some paths are poorly lit after dark"
+    ],
+    "routes": [
+      {
+        "name": "Mosswood Park Loop",
+        "miles": 0.5,
+        "color": "#2563eb",
+        "notes": "Loop along paths within Mosswood Park.",
+        "type": "loop",
+        "trail_type": "loop",
+        "one_way_miles": 0.25,
+        "path": [
+          [37.82284, -122.25982],
+          [37.82458, -122.26035],
+          [37.82488, -122.26137],
+          [37.82458, -122.26148],
+          [37.82488, -122.26137],
+          [37.82466, -122.26067],
+          [37.82378, -122.26112],
+          [37.82284, -122.25982]
+        ]
+      },
+      {
+        "name": "Alternative Mosswood Park Walk",
+        "miles": 0.5,
+        "color": "#9333ea",
+        "notes": "Out-and-back along paths within Mosswood Park. Starts at a different mapped point from the main route.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 0.25,
+        "path": [
+          [37.82458, -122.25952],
+          [37.82395, -122.25939],
+          [37.8235, -122.25979],
+          [37.82351, -122.25997],
+          [37.82382, -122.26033],
+          [37.82458, -122.26035],
+          [37.82479, -122.26121],
+          [37.8251, -122.26158]
+        ]
+      }
+    ],
+    "external_link": "https://www.oaklandca.gov/Community/Parks-Facilities/Recreation-Centers/Mosswood-Recreation-Center"
+  },
+  {
+    "id": "estuary-park",
+    "name": "Estuary Park – Waterfront Walk",
+    "region": "Warm Up / Local Parks",
+    "lat": 37.79009,
+    "lng": -122.26894,
+    "distance_miles": 0.5,
+    "trail_type": "out-and-back",
+    "one_way_miles": 0.25,
+    "elevation_gain_ft": 40,
+    "crowd_level": "low",
+    "access_mode": [
+      "walk",
+      "bike",
+      "drive"
+    ],
+    "access_notes": "About a mile south of downtown Oakland near Jack London Square; walkable on city streets. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 2,
+    "content_notes": "A very short waterfront warm-up south of downtown, with views across the Oakland Estuary toward Alameda. I can combine it with nearby waterfront paths for a longer walk.",
+    "wildlife": [
+      "cormorants",
+      "gulls",
+      "brown pelicans"
+    ],
+    "trees": [
+      "Coast Live Oak",
+      "Coast Redwood",
+      "Fremont Cottonwood",
+      "California Buckeye",
+      "California Sycamore"
+    ],
+    "hazards": [
+      "Watch for traffic and bicycles at street crossings and shared paths",
+      "Visit during park hours; some paths are poorly lit after dark",
+      "Keep a safe distance from water edges; bring a layer for wind and fog",
+      "Seasonal mussel quarantine: California's annual quarantine usually runs May 1–October 31; check CDPH for current or extended advisories"
+    ],
+    "routes": [
+      {
+        "name": "Estuary Park Walk",
+        "miles": 0.5,
+        "color": "#2563eb",
+        "notes": "Out-and-back along paths within Estuary Park.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 0.25,
+        "path": [
+          [37.79009, -122.26894],
+          [37.7902, -122.2685],
+          [37.7903, -122.26844],
+          [37.79022, -122.26825],
+          [37.78978, -122.26806],
+          [37.78932, -122.26692],
+          [37.79005, -122.26646],
+          [37.79045, -122.26542]
+        ]
+      },
+      {
+        "name": "Alternative Estuary Park Walk",
+        "miles": 0.4,
+        "color": "#9333ea",
+        "notes": "Out-and-back along paths within Estuary Park. Starts at a different mapped point from the main route.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 0.2,
+        "path": [
+          [37.79017, -122.2664],
+          [37.78932, -122.26692],
+          [37.78978, -122.26806],
+          [37.78989, -122.26815],
+          [37.79022, -122.26825],
+          [37.7903, -122.26844],
+          [37.7902, -122.2685],
+          [37.79009, -122.26894]
+        ]
+      }
+    ],
+    "external_link": "https://www.oaklandca.gov/Government/Oakland-Improvement-Projects/Estuary-Park-Project"
+  },
+  {
+    "id": "middle-harbor",
+    "name": "Middle Harbor Shoreline Park – Park Loop",
+    "region": "Warm Up / Local Parks",
+    "lat": 37.80649,
+    "lng": -122.32443,
+    "distance_miles": 1.6,
+    "trail_type": "loop",
+    "one_way_miles": 0.8,
+    "elevation_gain_ft": 70,
+    "crowd_level": "low",
+    "access_mode": [
+      "bike",
+      "drive"
+    ],
+    "access_notes": "A mostly flat bike ride of around 3–4 miles from downtown Oakland. Walking is possible but long, so this entry focuses on biking and driving. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "Wide views of San Francisco, the bay, and the working port. Good shoreline birdlife, but little shade and frequent wind.",
+    "wildlife": [
+      "shorebirds",
+      "harbor seals",
+      "brown pelicans",
+      "ground squirrels"
+    ],
+    "trees": [
+      "Coast Live Oak",
+      "Monterey Cypress",
+      "Willow"
+    ],
+    "hazards": [
+      "Watch for traffic and bicycles at street crossings and shared paths",
+      "Visit during park hours; some paths are poorly lit after dark",
+      "Keep a safe distance from water edges; bring a layer for wind and fog",
+      "Seasonal mussel quarantine: California's annual quarantine usually runs May 1–October 31; check CDPH for current or extended advisories"
+    ],
+    "routes": [
+      {
+        "name": "Middle Harbor Shoreline Park Loop",
+        "miles": 1.6,
+        "color": "#2563eb",
+        "notes": "Loop along paths within Middle Harbor Shoreline Park.",
+        "type": "loop",
+        "trail_type": "loop",
+        "one_way_miles": 0.8,
+        "path": [
+          [37.80649, -122.32443],
+          [37.80391, -122.3234],
+          [37.80008, -122.32495],
+          [37.80003, -122.32996],
+          [37.80008, -122.32495],
+          [37.80339, -122.32359],
+          [37.80576, -122.32519],
+          [37.80649, -122.32443]
+        ]
+      },
+      {
+        "name": "Alternative Middle Harbor Shoreline Park Walk",
+        "miles": 1.5,
+        "color": "#9333ea",
+        "notes": "Out-and-back along paths within Middle Harbor Shoreline Park. Starts at a different mapped point from the main route.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 0.75,
+        "path": [
+          [37.79929, -122.32536],
+          [37.79944, -122.3259],
+          [37.80013, -122.32493],
+          [37.80391, -122.3234],
+          [37.80669, -122.32461],
+          [37.80727, -122.32683],
+          [37.80717, -122.32703],
+          [37.80731, -122.32733]
+        ]
+      }
+    ],
+    "external_link": "https://www.portofoakland.com/community/waterfront-recreation/middle-harbor-shoreline-park"
+  },
+  {
+    "id": "piedmont-park",
+    "name": "Piedmont Park – Park Loop",
+    "region": "Warm Up / Local Parks",
+    "lat": 37.82347,
+    "lng": -122.22963,
+    "distance_miles": 1,
+    "trail_type": "loop",
+    "one_way_miles": 0.5,
+    "elevation_gain_ft": 190,
+    "crowd_level": "moderate",
+    "access_mode": [
+      "walk",
+      "bike",
+      "drive"
+    ],
+    "access_notes": "Around 2.5–3 miles from downtown Oakland. The last part is uphill, making biking or driving easier; a longer walk is still possible. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "A hilly neighborhood park near the Oakland–Piedmont border, with wooded paths and a steep uphill walk. Too short for my ideal hike length.",
+    "wildlife": [
+      "squirrels",
+      "scrub jays",
+      "raccoons"
+    ],
+    "trees": [
+      "Coast Redwood",
+      "California Buckeye",
+      "Coast Live Oak",
+      "Bigleaf Maple",
+      "California Bay Laurel"
+    ],
+    "hazards": [
+      "Watch for traffic and bicycles at street crossings and shared paths",
+      "Visit during park hours; some paths are poorly lit after dark",
+      "Steep slopes and steps — take care when the ground is wet"
+    ],
+    "routes": [
+      {
+        "name": "Piedmont Park Loop",
+        "miles": 1,
+        "color": "#2563eb",
+        "notes": "Loop along paths within Piedmont Park.",
+        "type": "loop",
+        "trail_type": "loop",
+        "one_way_miles": 0.5,
+        "path": [
+          [37.82347, -122.22963],
+          [37.82369, -122.23071],
+          [37.82329, -122.23158],
+          [37.82004, -122.23475],
+          [37.82021, -122.2339],
+          [37.82149, -122.23264],
+          [37.82409, -122.23107],
+          [37.82347, -122.22963]
+        ]
+      },
+      {
+        "name": "Alternative Piedmont Park Walk",
+        "miles": 0.6,
+        "color": "#9333ea",
+        "notes": "Loop along paths within Piedmont Park. Starts at a different mapped point from the main route.",
+        "type": "loop",
+        "trail_type": "loop",
+        "one_way_miles": 0.3,
+        "path": [
+          [37.82299, -122.23237],
+          [37.82095, -122.23349],
+          [37.82004, -122.23475],
+          [37.82021, -122.2339],
+          [37.82143, -122.23271],
+          [37.82255, -122.23245],
+          [37.82221, -122.23307],
+          [37.82299, -122.23237]
+        ]
+      }
+    ],
+    "external_link": "https://www.oaklandca.gov/Community/Parks-Facilities/Parks"
+  },
+  {
+    "id": "joaquin-miller",
+    "name": "Joaquin Miller Park – Sunset Trail & Sequoia-Bayview Trail",
+    "region": "Warm Up / Local Parks",
+    "lat": 37.81182,
+    "lng": -122.18034,
+    "distance_miles": 3.5,
+    "trail_type": "loop",
+    "one_way_miles": 1.75,
+    "elevation_gain_ft": 480,
+    "crowd_level": "moderate",
+    "access_mode": [
+      "bike",
+      "drive"
+    ],
+    "access_notes": "From downtown Oakland, cycling involves a substantial hill climb; an e-bike or driving is easier. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 4,
+    "content_notes": "Redwood shade along with openings toward the bay. One of the closest matches to my ideal length, but poison oak grows beside some trails.",
+    "wildlife": [
+      "deer",
+      "Steller's jays",
+      "banana slugs",
+      "wild turkeys"
+    ],
+    "trees": [
+      "Coast Redwood",
+      "California Bay Laurel",
+      "Pacific Madrone",
+      "Coast Live Oak",
+      "Monterey Pine"
+    ],
+    "hazards": [
+      "Poison oak along woodland and creek edges — stay on the trail",
+      "Ticks in grass and leaf litter — check yourself after hiking",
+      "Muddy, slippery trails after rain"
+    ],
+    "routes": [
+      {
+        "name": "Sunset Trail & Sequoia-Bayview Trail",
+        "miles": 3.5,
+        "color": "#2563eb",
+        "notes": "Loop along Sunset Trail, Sequoia-Bayview Trail, Sinawik Trail.",
+        "type": "loop",
+        "trail_type": "loop",
+        "one_way_miles": 1.75,
+        "path": [
+          [37.81182, -122.18034],
+          [37.81375, -122.18062],
+          [37.81132, -122.18305],
+          [37.81517, -122.1894],
+          [37.8162, -122.19734],
+          [37.8088, -122.17779],
+          [37.81086, -122.17735],
+          [37.81182, -122.18034]
+        ]
+      },
+      {
+        "name": "Alternative: Sequoia-Bayview Trail",
+        "miles": 3.1,
+        "color": "#9333ea",
+        "notes": "Out-and-back along Sequoia-Bayview Trail. Starts at a different mapped point from the main route.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.55,
+        "path": [
+          [37.81577, -122.18506],
+          [37.81423, -122.18516],
+          [37.81375, -122.18062],
+          [37.81091, -122.18046],
+          [37.81086, -122.17735],
+          [37.80933, -122.17856],
+          [37.80951, -122.17647],
+          [37.8078, -122.17674]
+        ]
+      }
+    ],
+    "external_link": "https://www.oaklandca.gov/Community/Parks-Facilities/Parks/Joaquin-Miller-Park"
+  },
+  {
+    "id": "leona-heights",
+    "name": "Leona Heights Park – McDonell Trail & York Trail",
+    "region": "Warm Up / Local Parks",
+    "lat": 37.78943,
+    "lng": -122.17611,
+    "distance_miles": 1.9,
+    "trail_type": "out-and-back",
+    "one_way_miles": 0.95,
+    "elevation_gain_ft": 430,
+    "crowd_level": "low",
+    "access_mode": [
+      "bike",
+      "drive"
+    ],
+    "access_notes": "From downtown Oakland, cycling involves a substantial hill climb; an e-bike or driving is easier. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "A quieter Oakland canyon with steep wooded slopes and rock outcrops. Lots of shade in places; the route is shorter and steeper than my ideal hike.",
+    "wildlife": [
+      "deer",
+      "coyotes",
+      "woodpeckers",
+      "banana slugs"
+    ],
+    "trees": [
+      "Coast Live Oak",
+      "Coast Redwood",
+      "California Bay Laurel",
+      "Monterey Pine",
+      "California Buckeye"
+    ],
+    "hazards": [
+      "Poison oak along woodland and creek edges — stay on the trail",
+      "Ticks in grass and leaf litter — check yourself after hiking",
+      "Muddy, slippery trails after rain",
+      "Loose rocks and steep slopes — stay on established trails"
+    ],
+    "routes": [
+      {
+        "name": "McDonell Trail & York Trail",
+        "miles": 1.9,
+        "color": "#2563eb",
+        "notes": "Out-and-back along McDonell Trail, York Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 0.95,
+        "path": [
+          [37.78943, -122.17611],
+          [37.78885, -122.17366],
+          [37.78934, -122.17485],
+          [37.79074, -122.17428],
+          [37.79138, -122.17545],
+          [37.79375, -122.17253],
+          [37.79393, -122.17099],
+          [37.7924, -122.16901]
+        ]
+      },
+      {
+        "name": "Alternative: York Trail",
+        "miles": 1.4,
+        "color": "#9333ea",
+        "notes": "Out-and-back along York Trail. Starts at a different mapped point from the main route.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 0.7,
+        "path": [
+          [37.7924, -122.16901],
+          [37.79328, -122.1696],
+          [37.79401, -122.1718],
+          [37.79435, -122.1714],
+          [37.79442, -122.17187],
+          [37.79389, -122.17413],
+          [37.79271, -122.17604],
+          [37.79248, -122.17864]
+        ]
+      }
+    ],
+    "external_link": "https://www.oaklandca.gov/Community/Parks-Facilities/Parks"
+  },
+  {
+    "id": "claremont-canyon",
+    "name": "Claremont Canyon Regional Preserve – Gwin Canyon Trail",
+    "region": "Warm Up / Local Parks",
+    "lat": 37.86885,
+    "lng": -122.22663,
+    "distance_miles": 1.8,
+    "trail_type": "out-and-back",
+    "one_way_miles": 0.9,
+    "elevation_gain_ft": 620,
+    "crowd_level": "low",
+    "access_mode": [
+      "bike",
+      "drive"
+    ],
+    "access_notes": "From downtown Oakland, cycling involves a substantial hill climb; an e-bike or driving is easier. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "Climb from a wooded canyon toward open hills between Oakland and Berkeley. The scenery changes as I go up, with cooler shade in the lower canyon.",
+    "wildlife": [
+      "deer",
+      "wild turkeys",
+      "red-tailed hawks",
+      "coyotes"
+    ],
+    "trees": [
+      "California Bay Laurel",
+      "Coast Live Oak",
+      "California Buckeye",
+      "Coast Redwood",
+      "Bigleaf Maple"
+    ],
+    "hazards": [
+      "Poison oak along woodland and creek edges — stay on the trail",
+      "Ticks in grass and leaf litter — check yourself after hiking",
+      "Muddy, slippery trails after rain"
+    ],
+    "routes": [
+      {
+        "name": "Gwin Canyon Trail",
+        "miles": 1.8,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Gwin Canyon Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 0.9,
+        "path": [
+          [37.86885, -122.22663],
+          [37.86867, -122.2283],
+          [37.86655, -122.22931],
+          [37.86473, -122.22615],
+          [37.86458, -122.22476],
+          [37.86373, -122.22503],
+          [37.86301, -122.22428],
+          [37.86485, -122.22375]
+        ]
+      }
+    ],
+    "external_link": "https://www.ebparks.org/parks/claremont-canyon"
+  },
+  {
+    "id": "redwood-bowl",
+    "name": "Redwood Bowl / Roberts Regional – Graham Trail & Redwood Peak Trail",
+    "region": "Warm Up / Local Parks",
+    "lat": 37.80668,
+    "lng": -122.17467,
+    "distance_miles": 3,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.5,
+    "elevation_gain_ft": 500,
+    "crowd_level": "low",
+    "access_mode": [
+      "bike",
+      "drive"
+    ],
+    "access_notes": "From downtown Oakland, cycling involves a substantial hill climb; an e-bike or driving is easier. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "Tall trees and quiet forest near Oakland's Redwood Bowl. Plenty of shade and a hilly route, with only occasional openings for views.",
+    "wildlife": [
+      "deer",
+      "wild turkeys",
+      "Steller's jays",
+      "banana slugs"
+    ],
+    "trees": [
+      "Coast Redwood",
+      "California Bay Laurel",
+      "Pacific Madrone",
+      "Coast Live Oak",
+      "Monterey Pine"
+    ],
+    "hazards": [
+      "Poison oak along woodland and creek edges — stay on the trail",
+      "Ticks in grass and leaf litter — check yourself after hiking",
+      "Muddy, slippery trails after rain"
+    ],
+    "routes": [
+      {
+        "name": "Graham Trail & Redwood Peak Trail",
+        "miles": 3,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Graham Trail, Redwood Peak Trail, Dunn Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.5,
+        "path": [
+          [37.80668, -122.17467],
+          [37.80688, -122.17315],
+          [37.80931, -122.17365],
+          [37.80971, -122.17131],
+          [37.811, -122.171],
+          [37.81605, -122.176],
+          [37.81618, -122.17446],
+          [37.81837, -122.17603]
+        ]
+      },
+      {
+        "name": "Alternative: Dunn Trail",
+        "miles": 0.5,
+        "color": "#9333ea",
+        "notes": "Out-and-back along Dunn Trail. Starts at a different mapped point from the main route.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 0.25,
+        "path": [
+          [37.80835, -122.17019],
+          [37.80809, -122.17065],
+          [37.80802, -122.17164],
+          [37.80743, -122.17122],
+          [37.80714, -122.17136],
+          [37.80688, -122.17101],
+          [37.80667, -122.17109],
+          [37.80659, -122.17152]
+        ]
+      }
+    ],
+    "external_link": "https://www.ebparks.org/parks/roberts"
+  },
+  {
+    "id": "las-trampas",
+    "name": "Las Trampas Wilderness – Elderberry Trail",
+    "region": "East Bay Hills",
+    "lat": 37.81517,
+    "lng": -122.04921,
+    "distance_miles": 3.8,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.9,
+    "elevation_gain_ft": 890,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "Quiet hills between the East Bay and San Ramon Valley, mixing wooded canyons with open ridges. Bring water because upper sections are exposed.",
+    "wildlife": [
+      "deer",
+      "coyotes",
+      "red-tailed hawks",
+      "wild turkeys"
+    ],
+    "trees": [
+      "California Bay Laurel",
+      "Coast Live Oak",
+      "Canyon Live Oak",
+      "California Buckeye",
+      "Bigleaf Maple"
+    ],
+    "hazards": [
+      "Ticks in tall grass — stay on established trails",
+      "Rattlesnakes on warm, sunny days — give them space",
+      "Poison oak near some woodland and creek edges",
+      "Limited shade and high heat in summer — bring water"
+    ],
+    "routes": [
+      {
+        "name": "Elderberry Trail",
+        "miles": 3.8,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Elderberry Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.9,
+        "path": [
+          [37.81517, -122.04921],
+          [37.81266, -122.04617],
+          [37.81263, -122.04712],
+          [37.8095, -122.05046],
+          [37.80389, -122.04636],
+          [37.80209, -122.04278],
+          [37.80012, -122.04412],
+          [37.79555, -122.04232]
+        ]
+      }
+    ],
+    "external_link": "https://www.ebparks.org/parks/las-trampas"
+  },
+  {
+    "id": "tilden-seaview",
+    "name": "Tilden Regional Park – Wildcat Gorge Trail",
+    "region": "East Bay Hills",
+    "lat": 37.90476,
+    "lng": -122.25967,
+    "distance_miles": 3.2,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.6,
+    "elevation_gain_ft": 440,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "A quieter part of Tilden away from Lake Anza, moving between shaded canyon and grassy hills. Trail surfaces can be muddy in winter.",
+    "wildlife": [
+      "deer",
+      "wild turkeys",
+      "coyotes",
+      "California quail"
+    ],
+    "trees": [
+      "California Bay Laurel",
+      "Coast Live Oak",
+      "California Buckeye",
+      "Coast Redwood",
+      "Bigleaf Maple"
+    ],
+    "hazards": [
+      "Poison oak along woodland and creek edges — stay on the trail",
+      "Ticks in grass and leaf litter — check yourself after hiking",
+      "Muddy, slippery trails after rain"
+    ],
+    "routes": [
+      {
+        "name": "Wildcat Gorge Trail",
+        "miles": 3.2,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Wildcat Gorge Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.6,
+        "path": [
+          [37.90476, -122.25967],
+          [37.90369, -122.25865],
+          [37.90418, -122.25741],
+          [37.90317, -122.25497],
+          [37.89729, -122.2513],
+          [37.89537, -122.24824],
+          [37.8946, -122.24423],
+          [37.89437, -122.24817]
+        ]
+      },
+      {
+        "name": "Alternative: Seaview Trail & Curran Trail",
+        "miles": 3.8,
+        "color": "#9333ea",
+        "notes": "Out-and-back along Seaview Trail, Curran Trail. Starts at a different mapped point from the main route.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.9,
+        "path": [
+          [37.89477, -122.23521],
+          [37.90207, -122.24374],
+          [37.90139, -122.24776],
+          [37.90368, -122.24708],
+          [37.90208, -122.24962],
+          [37.90198, -122.25274],
+          [37.89858, -122.25188]
+        ]
+      }
+    ],
+    "external_link": "https://www.ebparks.org/parks/tilden"
+  },
+  {
+    "id": "wildcat-canyon",
+    "name": "Wildcat Canyon Regional Park – Havey Canyon Trail & Wildcat Creek Trail",
+    "region": "East Bay Hills",
+    "lat": 37.9347,
+    "lng": -122.29085,
+    "distance_miles": 3.3,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.65,
+    "elevation_gain_ft": 500,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "Rolling grassland and creek woodland north of Tilden, with views toward San Pablo Bay from higher ground. Much of the route is exposed to sun and wind.",
+    "wildlife": [
+      "deer",
+      "hawks",
+      "coyotes",
+      "ground squirrels"
+    ],
+    "trees": [
+      "California Buckeye",
+      "Coast Live Oak",
+      "California Bay Laurel",
+      "Pacific Madrone",
+      "Eucalyptus"
+    ],
+    "hazards": [
+      "Ticks in tall grass — stay on established trails",
+      "Rattlesnakes on warm, sunny days — give them space",
+      "Poison oak near some woodland and creek edges",
+      "Limited shade and high heat in summer — bring water",
+      "Grazing cattle — give cattle space and close gates behind you"
+    ],
+    "routes": [
+      {
+        "name": "Havey Canyon Trail & Wildcat Creek Trail",
+        "miles": 3.3,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Havey Canyon Trail, Wildcat Creek Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.65,
+        "path": [
+          [37.9347, -122.29085],
+          [37.93382, -122.28823],
+          [37.9353, -122.28457],
+          [37.93341, -122.28064],
+          [37.93414, -122.27419],
+          [37.93328, -122.27244],
+          [37.93716, -122.27288],
+          [37.9395, -122.27484]
+        ]
+      }
+    ],
+    "external_link": "https://www.ebparks.org/parks/wildcat-canyon"
+  },
+  {
+    "id": "redwood-regional",
+    "name": "Reinhardt Redwood Regional Park – French Trail & Stream Trail",
+    "region": "East Bay Hills",
+    "lat": 37.8124,
+    "lng": -122.16222,
+    "distance_miles": 3.8,
+    "trail_type": "loop",
+    "one_way_miles": 1.9,
+    "elevation_gain_ft": 630,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 4,
+    "content_notes": "A forest route through redwoods and mixed woodland, different from the better-known canyon entrance. Excellent shade, but fewer wide-open views.",
+    "wildlife": [
+      "deer",
+      "banana slugs",
+      "bobcats",
+      "Steller's jays"
+    ],
+    "trees": [
+      "Coast Redwood",
+      "California Bay Laurel",
+      "Pacific Madrone",
+      "Coast Live Oak",
+      "Monterey Pine"
+    ],
+    "hazards": [
+      "Poison oak along woodland and creek edges — stay on the trail",
+      "Ticks in grass and leaf litter — check yourself after hiking",
+      "Muddy, slippery trails after rain"
+    ],
+    "routes": [
+      {
+        "name": "French Trail & Stream Trail",
+        "miles": 3.8,
+        "color": "#2563eb",
+        "notes": "Loop along French Trail, Stream Trail, Chown Trail.",
+        "type": "loop",
+        "trail_type": "loop",
+        "one_way_miles": 1.9,
+        "path": [
+          [37.8124, -122.16222],
+          [37.81743, -122.16321],
+          [37.82434, -122.17525],
+          [37.82093, -122.17566],
+          [37.81818, -122.16626],
+          [37.81612, -122.1685],
+          [37.81613, -122.16491],
+          [37.8124, -122.16222]
+        ]
+      },
+      {
+        "name": "Alternative: Chown Trail & Stream Trail",
+        "miles": 3,
+        "color": "#9333ea",
+        "notes": "Out-and-back along Chown Trail, Stream Trail. Starts at a different mapped point from the main route.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.5,
+        "path": [
+          [37.80987, -122.16151],
+          [37.81169, -122.16178],
+          [37.81305, -122.16468],
+          [37.81207, -122.1614],
+          [37.81385, -122.16316],
+          [37.81349, -122.16165],
+          [37.8149, -122.16089],
+          [37.81757, -122.16354]
+        ]
+      }
+    ],
+    "external_link": "https://www.ebparks.org/parks/reinhardt-redwood"
+  },
+  {
+    "id": "anthony-chabot",
+    "name": "Anthony Chabot Regional Park – Goldenrod Trail",
+    "region": "East Bay Hills",
+    "lat": 37.74785,
+    "lng": -122.11406,
+    "distance_miles": 4.1,
+    "trail_type": "out-and-back",
+    "one_way_miles": 2.05,
+    "elevation_gain_ft": 470,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "A less busy section of Chabot away from the main fishing areas. Oak and bay woodland alternate with open slopes.",
+    "wildlife": [
+      "deer",
+      "wild turkeys",
+      "coyotes",
+      "red-tailed hawks"
+    ],
+    "trees": [
+      "Coast Live Oak",
+      "California Bay Laurel",
+      "Pacific Madrone",
+      "California Buckeye",
+      "Coast Redwood"
+    ],
+    "hazards": [
+      "Poison oak along woodland and creek edges — stay on the trail",
+      "Ticks in grass and leaf litter — check yourself after hiking",
+      "Muddy, slippery trails after rain"
+    ],
+    "routes": [
+      {
+        "name": "Goldenrod Trail",
+        "miles": 4.1,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Goldenrod Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 2.05,
+        "path": [
+          [37.74785, -122.11406],
+          [37.7464, -122.11532],
+          [37.75465, -122.11846],
+          [37.7565, -122.11777],
+          [37.76599, -122.12548]
+        ]
+      },
+      {
+        "name": "Alternative: Goldenrod Trail",
+        "miles": 2.2,
+        "color": "#9333ea",
+        "notes": "Out-and-back along Goldenrod Trail. Starts at a different mapped point from the main route.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.1,
+        "path": [
+          [37.74322, -122.11503],
+          [37.74471, -122.11449],
+          [37.7458, -122.11528],
+          [37.74825, -122.11511],
+          [37.75454, -122.11843],
+          [37.7565, -122.11777],
+          [37.75699, -122.11853],
+          [37.7575, -122.11869]
+        ]
+      }
+    ],
+    "external_link": "https://www.ebparks.org/parks/anthony-chabot"
+  },
+  {
+    "id": "shell-ridge",
+    "name": "Shell Ridge Open Space – Indian Creek Trail & Kovar Trail",
+    "region": "East Bay Hills",
+    "lat": 37.90014,
+    "lng": -122.04285,
+    "distance_miles": 3.5,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.75,
+    "elevation_gain_ft": 430,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "Oak woodland and ponds in the foothills east of Walnut Creek. Pleasant changing scenery, with limited shade on some hillsides.",
+    "wildlife": [
+      "deer",
+      "wild turkeys",
+      "woodpeckers",
+      "coyotes"
+    ],
+    "trees": [
+      "Valley Oak",
+      "California Buckeye",
+      "Blue Oak",
+      "Coast Live Oak",
+      "Fremont Cottonwood"
+    ],
+    "hazards": [
+      "Ticks in tall grass — stay on established trails",
+      "Rattlesnakes on warm, sunny days — give them space",
+      "Poison oak near some woodland and creek edges",
+      "Limited shade and high heat in summer — bring water"
+    ],
+    "routes": [
+      {
+        "name": "Indian Creek Trail & Kovar Trail",
+        "miles": 3.5,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Indian Creek Trail, Kovar Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.75,
+        "path": [
+          [37.90014, -122.04285],
+          [37.89888, -122.04016],
+          [37.90007, -122.03666],
+          [37.89866, -122.03548],
+          [37.89765, -122.03336],
+          [37.89785, -122.03181],
+          [37.89492, -122.02747],
+          [37.89222, -122.0187]
+        ]
+      }
+    ],
+    "external_link": "https://www.walnutcreekca.gov/Home/Components/FacilityDirectory/FacilityDirectory/10/664"
+  },
+  {
+    "id": "lime-ridge",
+    "name": "Lime Ridge Open Space – Blue Oak Trail & Ohlone Trail",
+    "region": "East Bay Hills",
+    "lat": 37.93049,
+    "lng": -122.00265,
+    "distance_miles": 3.8,
+    "trail_type": "loop",
+    "one_way_miles": 1.9,
+    "elevation_gain_ft": 690,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "Views across Walnut Creek and toward Mount Diablo, with oak and buckeye patches. Go early in warm weather because many ridges are sunny.",
+    "wildlife": [
+      "deer",
+      "red-tailed hawks",
+      "coyotes",
+      "California quail"
+    ],
+    "trees": [
+      "California Buckeye",
+      "Valley Oak",
+      "Olive",
+      "Coast Live Oak",
+      "Blue Oak"
+    ],
+    "hazards": [
+      "Ticks in tall grass — stay on established trails",
+      "Rattlesnakes on warm, sunny days — give them space",
+      "Poison oak near some woodland and creek edges",
+      "Limited shade and high heat in summer — bring water"
+    ],
+    "routes": [
+      {
+        "name": "Blue Oak Trail & Ohlone Trail",
+        "miles": 3.8,
+        "color": "#2563eb",
+        "notes": "Loop along Blue Oak Trail, Ohlone Trail, Lime Ridge Trail.",
+        "type": "loop",
+        "trail_type": "loop",
+        "one_way_miles": 1.9,
+        "path": [
+          [37.93049, -122.00265],
+          [37.93544, -121.99374],
+          [37.93284, -121.99101],
+          [37.93373, -121.98502],
+          [37.92465, -121.98301],
+          [37.92283, -121.99206],
+          [37.92752, -121.99285],
+          [37.93049, -122.00265]
+        ]
+      }
+    ],
+    "external_link": "https://www.walnutcreekca.gov/Home/Components/FacilityDirectory/FacilityDirectory/12/664"
+  },
+  {
+    "id": "mitchell-canyon",
+    "name": "Mount Diablo – Mitchell Canyon Road",
+    "region": "East Bay Hills",
+    "lat": 37.90878,
+    "lng": -121.95034,
+    "distance_miles": 4,
+    "trail_type": "out-and-back",
+    "one_way_miles": 2,
+    "elevation_gain_ft": 1000,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "A quieter northern approach into Mount Diablo through a wooded creek canyon. The scenery opens toward rocky hills as the trail climbs; the uphill return can be tiring.",
+    "wildlife": [
+      "deer",
+      "red-tailed hawks",
+      "coyotes",
+      "California quail"
+    ],
+    "trees": [
+      "Foothill Pine",
+      "California Buckeye",
+      "California Bay Laurel",
+      "Bigleaf Maple",
+      "Canyon Live Oak"
+    ],
+    "hazards": [
+      "Ticks in tall grass — stay on established trails",
+      "Rattlesnakes on warm, sunny days — give them space",
+      "Poison oak near some woodland and creek edges",
+      "Limited shade and high heat in summer — bring water"
+    ],
+    "routes": [
+      {
+        "name": "Mitchell Canyon Road",
+        "miles": 4,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Mitchell Canyon Road.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 2,
+        "path": [
+          [37.90878, -121.95034],
+          [37.89938, -121.9482],
+          [37.89504, -121.94171],
+          [37.89539, -121.93937],
+          [37.89446, -121.93791],
+          [37.89348, -121.93976],
+          [37.89179, -121.93809],
+          [37.89053, -121.93917]
+        ]
+      }
+    ],
+    "external_link": "https://www.parks.ca.gov/?page_id=517"
+  },
+  {
+    "id": "black-diamond",
+    "name": "Black Diamond Mines Regional Preserve – Old Homestead Loop Trail",
+    "region": "East Bay Hills",
+    "lat": 37.96547,
+    "lng": -121.82821,
+    "distance_miles": 4.2,
+    "trail_type": "out-and-back",
+    "one_way_miles": 2.1,
+    "elevation_gain_ft": 1020,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "Historic mining-area scenery and rolling hills near Antioch. Interesting history shots, but hot and dry with little summer shade.",
+    "wildlife": [
+      "deer",
+      "coyotes",
+      "red-tailed hawks",
+      "ground squirrels"
+    ],
+    "trees": [
+      "California Buckeye",
+      "Blue Oak",
+      "Interior Live Oak",
+      "Foothill Pine",
+      "Coulter Pine"
+    ],
+    "hazards": [
+      "Ticks in tall grass — stay on established trails",
+      "Rattlesnakes on warm, sunny days — give them space",
+      "Poison oak near some woodland and creek edges",
+      "Limited shade and high heat in summer — bring water",
+      "Dangerous abandoned mine openings — never enter mine shafts or leave permitted trails"
+    ],
+    "routes": [
+      {
+        "name": "Old Homestead Loop Trail",
+        "miles": 4.2,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Old Homestead Loop Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 2.1,
+        "path": [
+          [37.96547, -121.82821],
+          [37.96375, -121.83099],
+          [37.96141, -121.83172],
+          [37.95945, -121.83886],
+          [37.95651, -121.83947],
+          [37.95512, -121.84237],
+          [37.95782, -121.84656],
+          [37.96361, -121.84561]
+        ]
+      }
+    ],
+    "external_link": "https://www.ebparks.org/parks/black-diamond"
+  },
+  {
     "id": "huckleberry-botanic",
     "name": "Huckleberry Botanic Regional Preserve",
     "region": "East Bay Hills",
     "lat": 37.84215,
     "lng": -122.19057,
     "distance_miles": 2.2,
+    "trail_type": "loop",
+    "one_way_miles": 1.1,
     "elevation_gain_ft": 320,
     "crowd_level": "low",
     "access_mode": [
@@ -21,6 +1422,13 @@
       "red-tailed hawks",
       "California quail"
     ],
+    "trees": [
+      "California Bay Laurel",
+      "Pacific Madrone",
+      "Coast Live Oak",
+      "Canyon Live Oak",
+      "Coast Redwood"
+    ],
     "hazards": [
       "Poison oak mixed in with native shrubs — stay on the trail",
       "Ticks in tall grass — check ankles after hiking",
@@ -34,47 +1442,19 @@
         "notes": "Main loop along Lower Huckleberry Loop Trail and Upper Huckleberry Loop Trail and Upper Pinehurst Trail.",
         "type": "loop",
         "path": [
-          [
-            37.84215,
-            -122.19057
-          ],
-          [
-            37.83924,
-            -122.1884
-          ],
-          [
-            37.84054,
-            -122.18684
-          ],
-          [
-            37.83867,
-            -122.18616
-          ],
-          [
-            37.83747,
-            -122.18228
-          ],
-          [
-            37.83896,
-            -122.18727
-          ],
-          [
-            37.83838,
-            -122.18844
-          ],
-          [
-            37.84226,
-            -122.1944
-          ],
-          [
-            37.84311,
-            -122.19313
-          ],
-          [
-            37.84215,
-            -122.19057
-          ]
-        ]
+          [37.84215, -122.19057],
+          [37.83924, -122.1884],
+          [37.84054, -122.18684],
+          [37.83867, -122.18616],
+          [37.83747, -122.18228],
+          [37.83896, -122.18727],
+          [37.83838, -122.18844],
+          [37.84226, -122.1944],
+          [37.84311, -122.19313],
+          [37.84215, -122.19057]
+        ],
+        "trail_type": "loop",
+        "one_way_miles": 1.1
       },
       {
         "name": "Lower Huckleberry Loop",
@@ -83,47 +1463,19 @@
         "notes": "Out-and-back along Lower Huckleberry Loop Trail.",
         "type": "out-and-back",
         "path": [
-          [
-            37.84215,
-            -122.19057
-          ],
-          [
-            37.84144,
-            -122.18961
-          ],
-          [
-            37.84081,
-            -122.1897
-          ],
-          [
-            37.84086,
-            -122.18873
-          ],
-          [
-            37.83926,
-            -122.18843
-          ],
-          [
-            37.84037,
-            -122.18744
-          ],
-          [
-            37.84054,
-            -122.18684
-          ],
-          [
-            37.8398,
-            -122.18575
-          ],
-          [
-            37.83867,
-            -122.18616
-          ],
-          [
-            37.83854,
-            -122.18443
-          ]
-        ]
+          [37.84215, -122.19057],
+          [37.84144, -122.18961],
+          [37.84081, -122.1897],
+          [37.84086, -122.18873],
+          [37.83926, -122.18843],
+          [37.84037, -122.18744],
+          [37.84054, -122.18684],
+          [37.8398, -122.18575],
+          [37.83867, -122.18616],
+          [37.83854, -122.18443]
+        ],
+        "trail_type": "out-and-back",
+        "one_way_miles": 0.7
       }
     ],
     "external_link": "https://www.ebparks.org/parks/huckleberry"
@@ -135,6 +1487,8 @@
     "lat": 37.84802,
     "lng": -122.19329,
     "distance_miles": 3.3,
+    "trail_type": "loop",
+    "one_way_miles": 1.65,
     "elevation_gain_ft": 550,
     "crowd_level": "moderate",
     "access_mode": [
@@ -150,6 +1504,13 @@
       "coyotes",
       "ground squirrels"
     ],
+    "trees": [
+      "California Bay Laurel",
+      "Pacific Madrone",
+      "Coast Live Oak",
+      "Canyon Live Oak",
+      "Bigleaf Maple"
+    ],
     "hazards": [
       "Poison oak along narrow trail edges",
       "Ticks in tall grass — check ankles after hiking",
@@ -163,47 +1524,19 @@
         "notes": "Main loop along Volcanic Trail and Round Top Loop Trail and Quarry Trail and Quarry Road.",
         "type": "loop",
         "path": [
-          [
-            37.84802,
-            -122.19329
-          ],
-          [
-            37.85021,
-            -122.19598
-          ],
-          [
-            37.85388,
-            -122.19237
-          ],
-          [
-            37.86031,
-            -122.20113
-          ],
-          [
-            37.85886,
-            -122.1998
-          ],
-          [
-            37.85837,
-            -122.20337
-          ],
-          [
-            37.85549,
-            -122.19423
-          ],
-          [
-            37.85107,
-            -122.18978
-          ],
-          [
-            37.84792,
-            -122.1901
-          ],
-          [
-            37.84802,
-            -122.19329
-          ]
-        ]
+          [37.84802, -122.19329],
+          [37.85021, -122.19598],
+          [37.85388, -122.19237],
+          [37.86031, -122.20113],
+          [37.85886, -122.1998],
+          [37.85837, -122.20337],
+          [37.85549, -122.19423],
+          [37.85107, -122.18978],
+          [37.84792, -122.1901],
+          [37.84802, -122.19329]
+        ],
+        "trail_type": "loop",
+        "one_way_miles": 1.65
       },
       {
         "name": "Shorter Round Top Loop",
@@ -212,47 +1545,19 @@
         "notes": "Alternative loop along the Round Top Loop Trail and Bay Area Ridge Trail.",
         "type": "loop",
         "path": [
-          [
-            37.84802,
-            -122.19329
-          ],
-          [
-            37.84958,
-            -122.1956
-          ],
-          [
-            37.8493,
-            -122.19647
-          ],
-          [
-            37.85198,
-            -122.1952
-          ],
-          [
-            37.85299,
-            -122.19267
-          ],
-          [
-            37.85388,
-            -122.19237
-          ],
-          [
-            37.85107,
-            -122.18978
-          ],
-          [
-            37.84881,
-            -122.18952
-          ],
-          [
-            37.84771,
-            -122.19052
-          ],
-          [
-            37.84802,
-            -122.19329
-          ]
-        ]
+          [37.84802, -122.19329],
+          [37.84958, -122.1956],
+          [37.8493, -122.19647],
+          [37.85198, -122.1952],
+          [37.85299, -122.19267],
+          [37.85388, -122.19237],
+          [37.85107, -122.18978],
+          [37.84881, -122.18952],
+          [37.84771, -122.19052],
+          [37.84802, -122.19329]
+        ],
+        "trail_type": "loop",
+        "one_way_miles": 0.7
       }
     ],
     "external_link": "https://www.ebparks.org/parks/sibley-volcanic"
@@ -264,6 +1569,8 @@
     "lat": 37.9273,
     "lng": -122.15812,
     "distance_miles": 3.8,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.9,
     "elevation_gain_ft": 550,
     "crowd_level": "low",
     "access_mode": [
@@ -279,6 +1586,13 @@
       "coyotes",
       "great horned owls"
     ],
+    "trees": [
+      "Coast Live Oak",
+      "California Bay Laurel",
+      "California Buckeye",
+      "Pacific Madrone",
+      "Bigleaf Maple"
+    ],
     "hazards": [
       "Ticks in tall grass — stay on the trail and check yourself afterward",
       "Poison oak along creek and woodland edges",
@@ -292,47 +1606,19 @@
         "notes": "Out-and-back along Abrigo Valley Trail.",
         "type": "out-and-back",
         "path": [
-          [
-            37.9273,
-            -122.15812
-          ],
-          [
-            37.93114,
-            -122.15688
-          ],
-          [
-            37.93408,
-            -122.15763
-          ],
-          [
-            37.93761,
-            -122.15691
-          ],
-          [
-            37.94164,
-            -122.15922
-          ],
-          [
-            37.94337,
-            -122.15928
-          ],
-          [
-            37.94513,
-            -122.15771
-          ],
-          [
-            37.94638,
-            -122.15303
-          ],
-          [
-            37.94659,
-            -122.15429
-          ],
-          [
-            37.9484,
-            -122.15189
-          ]
-        ]
+          [37.9273, -122.15812],
+          [37.93114, -122.15688],
+          [37.93408, -122.15763],
+          [37.93761, -122.15691],
+          [37.94164, -122.15922],
+          [37.94337, -122.15928],
+          [37.94513, -122.15771],
+          [37.94638, -122.15303],
+          [37.94659, -122.15429],
+          [37.9484, -122.15189]
+        ],
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.9
       },
       {
         "name": "Old Briones Road",
@@ -341,50 +1627,564 @@
         "notes": "Out-and-back along Old Briones Road Trail. Starts at a different mapped point from the main route.",
         "type": "out-and-back",
         "path": [
-          [
-            37.9282,
-            -122.15332
-          ],
-          [
-            37.9287,
-            -122.15196
-          ],
-          [
-            37.93066,
-            -122.14946
-          ],
-          [
-            37.93285,
-            -122.14804
-          ],
-          [
-            37.93374,
-            -122.14826
-          ],
-          [
-            37.93532,
-            -122.14339
-          ],
-          [
-            37.93496,
-            -122.14208
-          ],
-          [
-            37.93717,
-            -122.14098
-          ],
-          [
-            37.93796,
-            -122.13755
-          ],
-          [
-            37.93863,
-            -122.13774
-          ]
-        ]
+          [37.9282, -122.15332],
+          [37.9287, -122.15196],
+          [37.93066, -122.14946],
+          [37.93285, -122.14804],
+          [37.93374, -122.14826],
+          [37.93532, -122.14339],
+          [37.93496, -122.14208],
+          [37.93717, -122.14098],
+          [37.93796, -122.13755],
+          [37.93863, -122.13774]
+        ],
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.3
       }
     ],
     "external_link": "https://www.ebparks.org/parks/briones"
+  },
+  {
+    "id": "burdell",
+    "name": "Mount Burdell Open Space – Dwarf Oak Trail",
+    "region": "Bay Area",
+    "lat": 38.12293,
+    "lng": -122.6128,
+    "distance_miles": 3,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.5,
+    "elevation_gain_ft": 450,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "Oak woodland and grassy hills in northern Marin, with views toward the surrounding valleys. Shade is best in the wooded lower sections.",
+    "wildlife": [
+      "deer",
+      "wild turkeys",
+      "red-tailed hawks",
+      "coyotes"
+    ],
+    "trees": [
+      "California Bay Laurel",
+      "California Buckeye",
+      "Coast Live Oak",
+      "Valley Oak",
+      "Black Oak"
+    ],
+    "hazards": [
+      "Ticks in tall grass — stay on established trails",
+      "Rattlesnakes on warm, sunny days — give them space",
+      "Poison oak near some woodland and creek edges",
+      "Limited shade and high heat in summer — bring water"
+    ],
+    "routes": [
+      {
+        "name": "Dwarf Oak Trail",
+        "miles": 3,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Dwarf Oak Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.5,
+        "path": [
+          [38.12293, -122.6128],
+          [38.12433, -122.61367],
+          [38.1246, -122.60885],
+          [38.12588, -122.60755],
+          [38.12732, -122.60828],
+          [38.12786, -122.60624],
+          [38.12977, -122.60811],
+          [38.13566, -122.60622]
+        ]
+      }
+    ],
+    "external_link": "https://parks.marincounty.gov/parkspreserves/preserves/mount-burdell"
+  },
+  {
+    "id": "rush-creek",
+    "name": "Rush Creek Open Space – Bahia Ridge Fire Road & Blue Oak Trail",
+    "region": "Bay Area",
+    "lat": 38.13232,
+    "lng": -122.54726,
+    "distance_miles": 3.4,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.7,
+    "elevation_gain_ft": 410,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "A quieter Novato preserve with changing views over wetlands and hills. Spring wildflowers are a highlight; upper trails have limited shade.",
+    "wildlife": [
+      "deer",
+      "egrets",
+      "red-tailed hawks",
+      "coyotes"
+    ],
+    "trees": [
+      "Coast Live Oak",
+      "Blue Oak",
+      "Black Oak",
+      "California Buckeye",
+      "Pacific Madrone"
+    ],
+    "hazards": [
+      "Ticks in tall grass — stay on established trails",
+      "Rattlesnakes on warm, sunny days — give them space",
+      "Poison oak near some woodland and creek edges",
+      "Limited shade and high heat in summer — bring water"
+    ],
+    "routes": [
+      {
+        "name": "Bahia Ridge Fire Road & Blue Oak Trail",
+        "miles": 3.4,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Bahia Ridge Fire Road, Blue Oak Trail, Bahia Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.7,
+        "path": [
+          [38.13232, -122.54726],
+          [38.13275, -122.54597],
+          [38.12744, -122.54112],
+          [38.12462, -122.5351],
+          [38.12604, -122.53515],
+          [38.12811, -122.53116],
+          [38.12624, -122.53248],
+          [38.12613, -122.53171]
+        ]
+      },
+      {
+        "name": "Alternative: Bahia Ridge Fire Road & Acorn Trail",
+        "miles": 3,
+        "color": "#9333ea",
+        "notes": "Out-and-back along Bahia Ridge Fire Road, Acorn Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.5,
+        "path": [
+          [38.13232, -122.54726],
+          [38.13275, -122.54597],
+          [38.12744, -122.54112],
+          [38.1253, -122.53666],
+          [38.12542, -122.5355],
+          [38.12452, -122.53478],
+          [38.12399, -122.53208],
+          [38.12612, -122.52828]
+        ]
+      }
+    ],
+    "external_link": "https://parks.marincounty.gov/parkspreserves/parks/rush-creek-preserve"
+  },
+  {
+    "id": "coyote-hills",
+    "name": "Coyote Hills Regional Park – Meadowlark Trail & Bayview Trail",
+    "region": "Bay Area",
+    "lat": 37.54776,
+    "lng": -122.09227,
+    "distance_miles": 3.6,
+    "trail_type": "loop",
+    "one_way_miles": 1.8,
+    "elevation_gain_ft": 270,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "Views over South Bay wetlands and open hills, with spring wildflowers. Great for birds, but mostly exposed.",
+    "wildlife": [
+      "red-tailed hawks",
+      "egrets",
+      "ground squirrels",
+      "shorebirds"
+    ],
+    "trees": [
+      "Coast Live Oak",
+      "California Buckeye",
+      "Willow",
+      "California Sycamore",
+      "Eucalyptus"
+    ],
+    "hazards": [
+      "Ticks in tall grass — stay on established trails",
+      "Rattlesnakes on warm, sunny days — give them space",
+      "Poison oak near some woodland and creek edges",
+      "Limited shade and high heat in summer — bring water"
+    ],
+    "routes": [
+      {
+        "name": "Meadowlark Trail & Bayview Trail",
+        "miles": 3.6,
+        "color": "#2563eb",
+        "notes": "Loop along Meadowlark Trail, Bayview Trail, Soaproot Trail.",
+        "type": "loop",
+        "trail_type": "loop",
+        "one_way_miles": 1.8,
+        "path": [
+          [37.54776, -122.09227],
+          [37.55017, -122.09301],
+          [37.55143, -122.08985],
+          [37.5473, -122.08987],
+          [37.54203, -122.0793],
+          [37.55067, -122.09769],
+          [37.55017, -122.09301],
+          [37.54776, -122.09227]
+        ]
+      }
+    ],
+    "external_link": "https://www.ebparks.org/parks/coyote-hills"
+  },
+  {
+    "id": "garin",
+    "name": "Garin Regional Park – Chabot to Garin Regional Trail",
+    "region": "Bay Area",
+    "lat": 37.68179,
+    "lng": -122.02305,
+    "distance_miles": 3.5,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.75,
+    "elevation_gain_ft": 680,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "A hilly route through Garin's backcountry, with grassland and patches of oak and bay woodland. Quieter than the park's main entrance area.",
+    "wildlife": [
+      "deer",
+      "wild turkeys",
+      "coyotes",
+      "red-tailed hawks"
+    ],
+    "trees": [
+      "Coast Live Oak",
+      "California Bay Laurel",
+      "Bigleaf Maple",
+      "Coast Redwood",
+      "California Buckeye"
+    ],
+    "hazards": [
+      "Ticks in tall grass — stay on established trails",
+      "Rattlesnakes on warm, sunny days — give them space",
+      "Poison oak near some woodland and creek edges",
+      "Limited shade and high heat in summer — bring water",
+      "Grazing cattle may be present — keep your distance"
+    ],
+    "routes": [
+      {
+        "name": "Chabot to Garin Regional Trail",
+        "miles": 3.5,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Chabot to Garin Regional Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.75,
+        "path": [
+          [37.68179, -122.02305],
+          [37.67833, -122.02219],
+          [37.67494, -122.02405],
+          [37.67309, -122.02362],
+          [37.6732, -122.02246],
+          [37.67199, -122.02395],
+          [37.66885, -122.02385],
+          [37.66595, -122.015]
+        ]
+      },
+      {
+        "name": "Alternative: Chabot to Garin Regional Trail",
+        "miles": 1.8,
+        "color": "#9333ea",
+        "notes": "Out-and-back along Chabot to Garin Regional Trail. Starts at a different mapped point from the main route.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 0.9,
+        "path": [
+          [37.67708, -122.0233],
+          [37.67839, -122.02219],
+          [37.68266, -122.02327],
+          [37.68347, -122.02486],
+          [37.68474, -122.02481],
+          [37.68449, -122.02601],
+          [37.68538, -122.0268]
+        ]
+      }
+    ],
+    "external_link": "https://www.ebparks.org/parks/garin"
+  },
+  {
+    "id": "edgewood",
+    "name": "Edgewood Park & Natural Preserve – Sylvan Trail & Edgewood Trail",
+    "region": "Bay Area",
+    "lat": 37.46404,
+    "lng": -122.27953,
+    "distance_miles": 3.6,
+    "trail_type": "loop",
+    "one_way_miles": 1.8,
+    "elevation_gain_ft": 540,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 4,
+    "content_notes": "A mix of oak woodland and open hills on the Peninsula, known for spring wildflowers. Good length and changing scenery; some exposed sections and brush.",
+    "wildlife": [
+      "deer",
+      "bobcats",
+      "wild turkeys",
+      "butterflies"
+    ],
+    "trees": [
+      "Coast Live Oak",
+      "Pacific Madrone",
+      "California Buckeye",
+      "California Bay Laurel",
+      "Valley Oak"
+    ],
+    "hazards": [
+      "Poison oak along woodland and creek edges — stay on the trail",
+      "Ticks in grass and leaf litter — check yourself after hiking",
+      "Muddy, slippery trails after rain"
+    ],
+    "routes": [
+      {
+        "name": "Sylvan Trail & Edgewood Trail",
+        "miles": 3.6,
+        "color": "#2563eb",
+        "notes": "Loop along Sylvan Trail, Edgewood Trail, Ridgeview Trail.",
+        "type": "loop",
+        "trail_type": "loop",
+        "one_way_miles": 1.8,
+        "path": [
+          [37.46404, -122.27953],
+          [37.46651, -122.29003],
+          [37.46839, -122.28968],
+          [37.46936, -122.2855],
+          [37.47242, -122.28354],
+          [37.46939, -122.28317],
+          [37.47089, -122.27708],
+          [37.46404, -122.27953]
+        ]
+      },
+      {
+        "name": "Alternative: Sylvan Trail & Franciscan Trail",
+        "miles": 2.8,
+        "color": "#9333ea",
+        "notes": "Loop along Sylvan Trail, Franciscan Trail, Live Oak Trail. Starts at a different mapped point from the main route.",
+        "type": "loop",
+        "trail_type": "loop",
+        "one_way_miles": 1.4,
+        "path": [
+          [37.46723, -122.28597],
+          [37.46404, -122.27953],
+          [37.47032, -122.27651],
+          [37.47, -122.28085],
+          [37.46739, -122.2811],
+          [37.46723, -122.28597]
+        ]
+      }
+    ],
+    "external_link": "https://www.smcgov.org/parks/edgewood-park-natural-preserve"
+  },
+  {
+    "id": "pulgas-ridge",
+    "name": "Pulgas Ridge Open Space – Dusky-footed Woodrat Trail & Hassler Trail",
+    "region": "Bay Area",
+    "lat": 37.47595,
+    "lng": -122.28622,
+    "distance_miles": 3.2,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.6,
+    "elevation_gain_ft": 620,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "Narrow Peninsula ridge trails above the Crystal Springs area. Woodland and meadow alternate, with glimpses toward the reservoir.",
+    "wildlife": [
+      "deer",
+      "bobcats",
+      "coyotes",
+      "California quail"
+    ],
+    "trees": [
+      "Coast Live Oak",
+      "California Buckeye",
+      "California Bay Laurel",
+      "Pacific Madrone",
+      "Valley Oak"
+    ],
+    "hazards": [
+      "Poison oak along woodland and creek edges — stay on the trail",
+      "Ticks in grass and leaf litter — check yourself after hiking",
+      "Muddy, slippery trails after rain"
+    ],
+    "routes": [
+      {
+        "name": "Dusky-footed Woodrat Trail & Hassler Trail",
+        "miles": 3.2,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Dusky-footed Woodrat Trail, Hassler Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.6,
+        "path": [
+          [37.47595, -122.28622],
+          [37.47964, -122.28707],
+          [37.48275, -122.29109],
+          [37.48544, -122.29194],
+          [37.4853, -122.29385],
+          [37.48687, -122.29471],
+          [37.48777, -122.29357],
+          [37.48578, -122.29528]
+        ]
+      },
+      {
+        "name": "Alternative: Dusky-footed Woodrat Trail",
+        "miles": 2.6,
+        "color": "#9333ea",
+        "notes": "Out-and-back along Dusky-footed Woodrat Trail. Starts at a different mapped point from the main route.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.3,
+        "path": [
+          [37.4793, -122.29813],
+          [37.47987, -122.29681],
+          [37.48027, -122.29803],
+          [37.48204, -122.29615],
+          [37.48334, -122.29697],
+          [37.48703, -122.29531],
+          [37.48777, -122.29357],
+          [37.48602, -122.29388]
+        ]
+      }
+    ],
+    "external_link": "https://www.openspace.org/preserves/pulgas-ridge"
+  },
+  {
+    "id": "windy-hill",
+    "name": "Windy Hill Open Space – Lost Trail",
+    "region": "Bay Area",
+    "lat": 37.36009,
+    "lng": -122.24227,
+    "distance_miles": 3.8,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.9,
+    "elevation_gain_ft": 950,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 4,
+    "content_notes": "Forest and open hillside meet around Windy Hill, offering shaded sections and views through the trees. Check the map carefully where several trails meet.",
+    "wildlife": [
+      "deer",
+      "bobcats",
+      "red-tailed hawks",
+      "Steller's jays"
+    ],
+    "trees": [
+      "Coast Live Oak",
+      "Douglas Fir",
+      "Pacific Madrone",
+      "California Bay Laurel",
+      "Bigleaf Maple"
+    ],
+    "hazards": [
+      "Poison oak along woodland and creek edges — stay on the trail",
+      "Ticks in grass and leaf litter — check yourself after hiking",
+      "Muddy, slippery trails after rain"
+    ],
+    "routes": [
+      {
+        "name": "Lost Trail",
+        "miles": 3.8,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Lost Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.9,
+        "path": [
+          [37.36009, -122.24227],
+          [37.35845, -122.23963],
+          [37.35695, -122.24099],
+          [37.35219, -122.23838],
+          [37.35286, -122.23655],
+          [37.35086, -122.2338],
+          [37.3519, -122.23098],
+          [37.34953, -122.23121]
+        ]
+      }
+    ],
+    "external_link": "https://www.openspace.org/preserves/windy-hill"
+  },
+  {
+    "id": "wunderlich",
+    "name": "Wunderlich County Park – Alambique Trail & Bear Gulch Trail",
+    "region": "Bay Area",
+    "lat": 37.39984,
+    "lng": -122.27421,
+    "distance_miles": 3.6,
+    "trail_type": "loop",
+    "one_way_miles": 1.8,
+    "elevation_gain_ft": 570,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 4,
+    "content_notes": "Deep shade under redwoods and mixed forest near Woodside. Beautiful trees and a good hiking length, but few expansive views.",
+    "wildlife": [
+      "deer",
+      "banana slugs",
+      "Steller's jays",
+      "bobcats"
+    ],
+    "trees": [
+      "Coast Redwood",
+      "California Bay Laurel",
+      "Coast Live Oak",
+      "Pacific Madrone",
+      "Tanoak"
+    ],
+    "hazards": [
+      "Poison oak along woodland and creek edges — stay on the trail",
+      "Ticks in grass and leaf litter — check yourself after hiking",
+      "Muddy, slippery trails after rain"
+    ],
+    "routes": [
+      {
+        "name": "Alambique Trail & Bear Gulch Trail",
+        "miles": 3.6,
+        "color": "#2563eb",
+        "notes": "Loop along Alambique Trail, Bear Gulch Trail, Redwood Trail.",
+        "type": "loop",
+        "trail_type": "loop",
+        "one_way_miles": 1.8,
+        "path": [
+          [37.39984, -122.27421],
+          [37.40518, -122.27531],
+          [37.40527, -122.27228],
+          [37.40898, -122.27083],
+          [37.40331, -122.26343],
+          [37.40423, -122.26053],
+          [37.39773, -122.2645],
+          [37.39984, -122.27421]
+        ]
+      }
+    ],
+    "external_link": "https://www.smcgov.org/parks/wunderlich-park"
   },
   {
     "id": "san-bruno-mountain",
@@ -393,6 +2193,8 @@
     "lat": 37.68956,
     "lng": -122.43602,
     "distance_miles": 3.2,
+    "trail_type": "loop",
+    "one_way_miles": 1.6,
     "elevation_gain_ft": 570,
     "crowd_level": "moderate",
     "access_mode": [
@@ -406,6 +2208,13 @@
       "coyotes",
       "Mission blue butterflies",
       "California quail"
+    ],
+    "trees": [
+      "Monterey Cypress",
+      "Coast Live Oak",
+      "Willow",
+      "Eucalyptus",
+      "Monterey Pine"
     ],
     "hazards": [
       "Poison oak along brushy trail edges",
@@ -421,47 +2230,19 @@
         "notes": "Main loop along Summit Loop Trail.",
         "type": "loop",
         "path": [
-          [
-            37.68956,
-            -122.43602
-          ],
-          [
-            37.68833,
-            -122.44028
-          ],
-          [
-            37.6935,
-            -122.44804
-          ],
-          [
-            37.69813,
-            -122.44591
-          ],
-          [
-            37.69566,
-            -122.44546
-          ],
-          [
-            37.69849,
-            -122.44285
-          ],
-          [
-            37.69507,
-            -122.4359
-          ],
-          [
-            37.69382,
-            -122.437
-          ],
-          [
-            37.69017,
-            -122.43421
-          ],
-          [
-            37.68956,
-            -122.43602
-          ]
-        ]
+          [37.68956, -122.43602],
+          [37.68833, -122.44028],
+          [37.6935, -122.44804],
+          [37.69813, -122.44591],
+          [37.69566, -122.44546],
+          [37.69849, -122.44285],
+          [37.69507, -122.4359],
+          [37.69382, -122.437],
+          [37.69017, -122.43421],
+          [37.68956, -122.43602]
+        ],
+        "trail_type": "loop",
+        "one_way_miles": 1.6
       },
       {
         "name": "Shorter Summit Loop",
@@ -470,47 +2251,19 @@
         "notes": "Out-and-back along Summit Loop Trail.",
         "type": "out-and-back",
         "path": [
-          [
-            37.68956,
-            -122.43602
-          ],
-          [
-            37.68872,
-            -122.43717
-          ],
-          [
-            37.68904,
-            -122.43807
-          ],
-          [
-            37.68831,
-            -122.43846
-          ],
-          [
-            37.68833,
-            -122.44028
-          ],
-          [
-            37.6913,
-            -122.44268
-          ],
-          [
-            37.69094,
-            -122.44407
-          ],
-          [
-            37.6935,
-            -122.44804
-          ],
-          [
-            37.69501,
-            -122.44799
-          ],
-          [
-            37.69813,
-            -122.44591
-          ]
-        ]
+          [37.68956, -122.43602],
+          [37.68872, -122.43717],
+          [37.68904, -122.43807],
+          [37.68831, -122.43846],
+          [37.68833, -122.44028],
+          [37.6913, -122.44268],
+          [37.69094, -122.44407],
+          [37.6935, -122.44804],
+          [37.69501, -122.44799],
+          [37.69813, -122.44591]
+        ],
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.4
       }
     ],
     "external_link": "https://www.parks.ca.gov/?page_id=518"
@@ -522,6 +2275,8 @@
     "lat": 38.00729,
     "lng": -122.49941,
     "distance_miles": 3.9,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.95,
     "elevation_gain_ft": 600,
     "crowd_level": "low",
     "access_mode": [
@@ -537,6 +2292,13 @@
       "red-tailed hawks",
       "wild turkeys"
     ],
+    "trees": [
+      "Pacific Madrone",
+      "Coast Live Oak",
+      "California Bay Laurel",
+      "Black Oak",
+      "California Buckeye"
+    ],
     "hazards": [
       "Poison oak along shaded woodland edges",
       "Ticks in tall grass — check ankles after hiking",
@@ -551,47 +2313,19 @@
         "notes": "Out-and-back along Bay View Trail.",
         "type": "out-and-back",
         "path": [
-          [
-            38.00729,
-            -122.49941
-          ],
-          [
-            38.00505,
-            -122.50143
-          ],
-          [
-            38.00706,
-            -122.50143
-          ],
-          [
-            38.00466,
-            -122.50288
-          ],
-          [
-            38.00097,
-            -122.50276
-          ],
-          [
-            38.00124,
-            -122.50064
-          ],
-          [
-            37.99851,
-            -122.50036
-          ],
-          [
-            37.99879,
-            -122.49904
-          ],
-          [
-            37.99711,
-            -122.4979
-          ],
-          [
-            37.99812,
-            -122.49546
-          ]
-        ]
+          [38.00729, -122.49941],
+          [38.00505, -122.50143],
+          [38.00706, -122.50143],
+          [38.00466, -122.50288],
+          [38.00097, -122.50276],
+          [38.00124, -122.50064],
+          [37.99851, -122.50036],
+          [37.99879, -122.49904],
+          [37.99711, -122.4979],
+          [37.99812, -122.49546]
+        ],
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.95
       },
       {
         "name": "Shoreline",
@@ -600,50 +2334,598 @@
         "notes": "Out-and-back along Shoreline Trail. Starts at a different mapped point from the main route.",
         "type": "out-and-back",
         "path": [
-          [
-            38.00258,
-            -122.49598
-          ],
-          [
-            38.00199,
-            -122.49562
-          ],
-          [
-            38.00222,
-            -122.49435
-          ],
-          [
-            38.00347,
-            -122.49487
-          ],
-          [
-            38.00363,
-            -122.49388
-          ],
-          [
-            38.00479,
-            -122.49429
-          ],
-          [
-            38.00715,
-            -122.49333
-          ],
-          [
-            38.00721,
-            -122.49047
-          ],
-          [
-            38.00633,
-            -122.48819
-          ],
-          [
-            38.0049,
-            -122.4881
-          ]
-        ]
+          [38.00258, -122.49598],
+          [38.00199, -122.49562],
+          [38.00222, -122.49435],
+          [38.00347, -122.49487],
+          [38.00363, -122.49388],
+          [38.00479, -122.49429],
+          [38.00715, -122.49333],
+          [38.00721, -122.49047],
+          [38.00633, -122.48819],
+          [38.0049, -122.4881]
+        ],
+        "trail_type": "out-and-back",
+        "one_way_miles": 1
       }
     ],
     "external_link": "https://www.parks.ca.gov/?page_id=466"
+  },
+  {
+    "id": "montara-mountain",
+    "name": "McNee Ranch / Montara Mountain – Old San Pedro Mountain Road & North Peak Access Road",
+    "region": "Coastal",
+    "lat": 37.56057,
+    "lng": -122.50333,
+    "distance_miles": 3.8,
+    "trail_type": "loop",
+    "one_way_miles": 1.9,
+    "elevation_gain_ft": 520,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 4,
+    "content_notes": "Ocean views from the slopes below Montara Mountain, often with fog moving along the coast. Good hiking length, but most sections are exposed.",
+    "wildlife": [
+      "deer",
+      "coyotes",
+      "red-tailed hawks",
+      "California quail"
+    ],
+    "trees": [
+      "Monterey Cypress",
+      "Monterey Pine",
+      "Willow",
+      "Eucalyptus",
+      "Bishop Pine"
+    ],
+    "hazards": [
+      "Strong wind and fast-moving fog — carry a warm layer",
+      "Poison oak and ticks near brush",
+      "Keep clear of steep slopes and loose gravel"
+    ],
+    "routes": [
+      {
+        "name": "Old San Pedro Mountain Road & North Peak Access Road",
+        "miles": 3.8,
+        "color": "#2563eb",
+        "notes": "Loop along Old San Pedro Mountain Road, North Peak Access Road.",
+        "type": "loop",
+        "trail_type": "loop",
+        "one_way_miles": 1.9,
+        "path": [
+          [37.56057, -122.50333],
+          [37.55123, -122.5089],
+          [37.5462, -122.50423],
+          [37.55104, -122.50889],
+          [37.55553, -122.50825],
+          [37.55684, -122.51174],
+          [37.56207, -122.50575],
+          [37.56057, -122.50333]
+        ]
+      },
+      {
+        "name": "Alternative: Old San Pedro Mountain Road",
+        "miles": 4,
+        "color": "#9333ea",
+        "notes": "Out-and-back along Old San Pedro Mountain Road. Starts at a different mapped point from the main route.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 2,
+        "path": [
+          [37.55605, -122.50979],
+          [37.55962, -122.509],
+          [37.5585, -122.50749],
+          [37.56068, -122.50718],
+          [37.56182, -122.50431],
+          [37.56308, -122.50715],
+          [37.56418, -122.50283],
+          [37.56855, -122.50042]
+        ]
+      }
+    ],
+    "external_link": "https://www.parks.ca.gov/?page_id=532"
+  },
+  {
+    "id": "pedro-point",
+    "name": "Pedro Point Headlands – South Ridge Trail & Arroyo Trail",
+    "region": "Coastal",
+    "lat": 37.58615,
+    "lng": -122.50491,
+    "distance_miles": 1.7,
+    "trail_type": "loop",
+    "one_way_miles": 0.85,
+    "elevation_gain_ft": 420,
+    "crowd_level": "moderate",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "Coastal bluff views above Pacifica. Shorter than my preferred hike and mostly sunny; weekends can be busier.",
+    "wildlife": [
+      "red-tailed hawks",
+      "brown pelicans",
+      "coyotes",
+      "California quail"
+    ],
+    "trees": [
+      "Monterey Cypress",
+      "Monterey Pine",
+      "Willow",
+      "Eucalyptus",
+      "Coast Live Oak"
+    ],
+    "hazards": [
+      "Sneaker waves — never turn your back on the ocean; check tides before visiting the shore",
+      "Unstable cliffs and slippery rocks — stay on established bluff trails",
+      "Seasonal mussel quarantine: California's annual quarantine usually runs May 1–October 31; check CDPH for current or extended advisories"
+    ],
+    "routes": [
+      {
+        "name": "South Ridge Trail & Arroyo Trail",
+        "miles": 1.7,
+        "color": "#2563eb",
+        "notes": "Loop along South Ridge Trail, Arroyo Trail, Bluff Trail.",
+        "type": "loop",
+        "trail_type": "loop",
+        "one_way_miles": 0.85,
+        "path": [
+          [37.58615, -122.50491],
+          [37.58733, -122.51284],
+          [37.59132, -122.51429],
+          [37.58963, -122.51333],
+          [37.58853, -122.51412],
+          [37.58764, -122.50801],
+          [37.58615, -122.50491]
+        ]
+      },
+      {
+        "name": "Alternative: South Ridge Trail & Bluff Trail",
+        "miles": 1.6,
+        "color": "#9333ea",
+        "notes": "Out-and-back along South Ridge Trail, Bluff Trail. Starts at a different mapped point from the main route.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 0.8,
+        "path": [
+          [37.59275, -122.51505],
+          [37.59238, -122.51516],
+          [37.59179, -122.51426],
+          [37.59049, -122.51433],
+          [37.58963, -122.51333],
+          [37.58885, -122.51423],
+          [37.58759, -122.51316],
+          [37.58602, -122.50741]
+        ]
+      }
+    ],
+    "external_link": "https://scc.ca.gov/pedro-point-coastal-trail/"
+  },
+  {
+    "id": "miwok",
+    "name": "Marin Headlands – Miwok Trail & Rhubarb Trail",
+    "region": "Coastal",
+    "lat": 37.86939,
+    "lng": -122.528,
+    "distance_miles": 4.1,
+    "trail_type": "out-and-back",
+    "one_way_miles": 2.05,
+    "elevation_gain_ft": 890,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 4,
+    "content_notes": "A ridge route above the Tennessee Valley area, with coastal views and some shaded oak and bay sections. A quieter alternative to following the main valley trail.",
+    "wildlife": [
+      "deer",
+      "red-tailed hawks",
+      "coyotes",
+      "bobcats"
+    ],
+    "trees": [
+      "Coast Live Oak",
+      "California Bay Laurel",
+      "Eucalyptus",
+      "California Buckeye",
+      "Coast Redwood"
+    ],
+    "hazards": [
+      "Poison oak along trail edges",
+      "Ticks in tall grass",
+      "Strong wind and fog on exposed sections",
+      "Seasonal mussel quarantine: California's annual quarantine usually runs May 1–October 31; check CDPH for current or extended advisories"
+    ],
+    "routes": [
+      {
+        "name": "Miwok Trail & Rhubarb Trail",
+        "miles": 4.1,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Miwok Trail, Rhubarb Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 2.05,
+        "path": [
+          [37.86939, -122.528],
+          [37.86658, -122.53217],
+          [37.87032, -122.53473],
+          [37.86883, -122.53817],
+          [37.87234, -122.54398],
+          [37.86798, -122.54613],
+          [37.8671, -122.54876],
+          [37.86739, -122.55156]
+        ]
+      },
+      {
+        "name": "Alternative: Miwok Trail",
+        "miles": 4.7,
+        "color": "#9333ea",
+        "notes": "Out-and-back along Miwok Trail. Starts at a different mapped point from the main route.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 2.35,
+        "path": [
+          [37.87047, -122.55194],
+          [37.86936, -122.54906],
+          [37.86745, -122.55164],
+          [37.8671, -122.54876],
+          [37.87201, -122.54221],
+          [37.86853, -122.53854],
+          [37.86217, -122.53689]
+        ]
+      }
+    ],
+    "external_link": "https://www.nps.gov/goga/planyourvisit/tennessee_valley.htm"
+  },
+  {
+    "id": "abbotts-lagoon",
+    "name": "Point Reyes – Abbotts Lagoon Trail",
+    "region": "Coastal",
+    "lat": 38.11952,
+    "lng": -122.95598,
+    "distance_miles": 2.7,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.35,
+    "elevation_gain_ft": 130,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "A quieter Point Reyes walk through meadows to a freshwater lagoon and coastal dunes. Great birdwatching, with very little shade.",
+    "wildlife": [
+      "waterfowl",
+      "shorebirds",
+      "deer",
+      "coyotes"
+    ],
+    "trees": [
+      "Monterey Cypress",
+      "Willow",
+      "Coast Live Oak"
+    ],
+    "hazards": [
+      "Sneaker waves — never turn your back on the ocean; check tides before visiting the shore",
+      "Unstable cliffs and slippery rocks — stay on established bluff trails",
+      "Seasonal mussel quarantine: California's annual quarantine usually runs May 1–October 31; check CDPH for current or extended advisories"
+    ],
+    "routes": [
+      {
+        "name": "Abbotts Lagoon Trail",
+        "miles": 2.7,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Abbotts Lagoon Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.35,
+        "path": [
+          [38.11952, -122.95598],
+          [38.11977, -122.95304],
+          [38.11862, -122.94711],
+          [38.11869, -122.94413],
+          [38.12157, -122.942],
+          [38.12252, -122.93916],
+          [38.12342, -122.93842],
+          [38.12361, -122.93556]
+        ]
+      },
+      {
+        "name": "Alternative: Abbotts Lagoon Trail",
+        "miles": 1.1,
+        "color": "#9333ea",
+        "notes": "Out-and-back along Abbotts Lagoon Trail. Starts at a different mapped point from the main route.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 0.55,
+        "path": [
+          [38.11878, -122.94614],
+          [38.11855, -122.94554],
+          [38.11899, -122.94502],
+          [38.11866, -122.94431],
+          [38.11884, -122.94375],
+          [38.11941, -122.9436],
+          [38.12157, -122.942],
+          [38.12251, -122.9392]
+        ]
+      }
+    ],
+    "external_link": "https://www.nps.gov/thingstodo/hike-the-abbotts-lagoon-trail-to-the-ocean.htm"
+  },
+  {
+    "id": "kortum",
+    "name": "Sonoma Coast – Kortum Trail",
+    "region": "Coastal",
+    "lat": 38.41272,
+    "lng": -123.10125,
+    "distance_miles": 3.4,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.7,
+    "elevation_gain_ft": 220,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 4,
+    "content_notes": "The Sonoma Coast bluffs offer long views of the ocean and rocky shoreline. Excellent scenery and a suitable length, but wind and lack of shade keep it from a 5.",
+    "wildlife": [
+      "harbor seals",
+      "brown pelicans",
+      "deer",
+      "gray whales"
+    ],
+    "trees": [
+      "Douglas Fir",
+      "Monterey Cypress",
+      "Willow",
+      "Monterey Pine",
+      "Tanoak"
+    ],
+    "hazards": [
+      "Sneaker waves — never turn your back on the ocean; check tides before visiting the shore",
+      "Unstable cliffs and slippery rocks — stay on established bluff trails",
+      "Seasonal mussel quarantine: California's annual quarantine usually runs May 1–October 31; check CDPH for current or extended advisories"
+    ],
+    "routes": [
+      {
+        "name": "Kortum Trail",
+        "miles": 3.4,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Kortum Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.7,
+        "path": [
+          [38.41272, -123.10125],
+          [38.41673, -123.10218],
+          [38.41656, -123.10427],
+          [38.41796, -123.10398],
+          [38.41864, -123.10684],
+          [38.4218, -123.10757],
+          [38.42269, -123.11299],
+          [38.42613, -123.11537]
+        ]
+      },
+      {
+        "name": "Alternative: Kortum Trail",
+        "miles": 3.3,
+        "color": "#9333ea",
+        "notes": "Out-and-back along Kortum Trail. Starts at a different mapped point from the main route.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.65,
+        "path": [
+          [38.41887, -123.10703],
+          [38.4218, -123.10757],
+          [38.42185, -123.11159],
+          [38.424, -123.1148],
+          [38.43223, -123.11665],
+          [38.43212, -123.11822],
+          [38.43335, -123.11846],
+          [38.43468, -123.12025]
+        ]
+      }
+    ],
+    "external_link": "https://www.parks.ca.gov/?page_id=451"
+  },
+  {
+    "id": "butano",
+    "name": "Butano State Park – Butano Fire Road",
+    "region": "Coastal",
+    "lat": 37.22935,
+    "lng": -122.3049,
+    "distance_miles": 3.8,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.9,
+    "elevation_gain_ft": 520,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "A remote, shaded forest in the Santa Cruz Mountains near the coast. Good for redwood footage; narrow roads make the drive longer.",
+    "wildlife": [
+      "banana slugs",
+      "deer",
+      "bobcats",
+      "Steller's jays"
+    ],
+    "trees": [
+      "Knobcone Pine",
+      "Coast Redwood",
+      "Pacific Madrone",
+      "Canyon Live Oak",
+      "Douglas Fir"
+    ],
+    "hazards": [
+      "Poison oak along woodland and creek edges — stay on the trail",
+      "Ticks in grass and leaf litter — check yourself after hiking",
+      "Muddy, slippery trails after rain",
+      "Fallen branches and winter road closures are possible — check park conditions"
+    ],
+    "routes": [
+      {
+        "name": "Butano Fire Road",
+        "miles": 3.8,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Butano Fire Road.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.9,
+        "path": [
+          [37.22935, -122.3049],
+          [37.22693, -122.30263],
+          [37.22633, -122.30034],
+          [37.22707, -122.29853],
+          [37.22298, -122.29458],
+          [37.22469, -122.29317],
+          [37.22476, -122.28884],
+          [37.222, -122.27987]
+        ]
+      }
+    ],
+    "external_link": "https://www.parks.ca.gov/?page_id=536"
+  },
+  {
+    "id": "wilder-ranch",
+    "name": "Wilder Ranch – Enchanted Loop & Wilder Ridge",
+    "region": "Coastal",
+    "lat": 36.9894,
+    "lng": -122.1091,
+    "distance_miles": 3.5,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.75,
+    "elevation_gain_ft": 450,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "Inland woodland and meadows away from the busier historic ranch and beach areas near Santa Cruz. A mix of shade and open coastal-range scenery.",
+    "wildlife": [
+      "deer",
+      "bobcats",
+      "wild turkeys",
+      "red-tailed hawks"
+    ],
+    "trees": [
+      "Coast Live Oak",
+      "Douglas Fir",
+      "Pacific Madrone",
+      "Coast Redwood",
+      "Tanoak"
+    ],
+    "hazards": [
+      "Poison oak along woodland and creek edges — stay on the trail",
+      "Ticks in grass and leaf litter — check yourself after hiking",
+      "Muddy, slippery trails after rain"
+    ],
+    "routes": [
+      {
+        "name": "Enchanted Loop & Wilder Ridge Loop",
+        "miles": 3.5,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Enchanted Loop, Wilder Ridge Loop, Enchanted Loop Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.75,
+        "path": [
+          [36.9894, -122.1091],
+          [36.98741, -122.11146],
+          [36.98798, -122.10923],
+          [36.98602, -122.11063],
+          [36.98843, -122.10583],
+          [36.9879, -122.09953],
+          [36.9839, -122.09902],
+          [36.98144, -122.09689]
+        ]
+      }
+    ],
+    "external_link": "https://www.parks.ca.gov/?page_id=549"
+  },
+  {
+    "id": "pillar-point",
+    "name": "Pillar Point Bluff – Jean Lauer Trail & Pillar Point Bluff Trail",
+    "region": "Coastal",
+    "lat": 37.5104,
+    "lng": -122.50237,
+    "distance_miles": 2.2,
+    "trail_type": "loop",
+    "one_way_miles": 1.1,
+    "elevation_gain_ft": 210,
+    "crowd_level": "moderate",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "Ocean and harbor views along the bluffs near Princeton. An easy coastal walk, but shorter than my ideal hike and mostly without shade.",
+    "wildlife": [
+      "harbor seals",
+      "brown pelicans",
+      "shorebirds",
+      "northern harriers"
+    ],
+    "trees": [
+      "Monterey Cypress",
+      "Monterey Pine",
+      "Willow",
+      "Eucalyptus",
+      "California Buckeye"
+    ],
+    "hazards": [
+      "Sneaker waves — never turn your back on the ocean; check tides before visiting the shore",
+      "Unstable cliffs and slippery rocks — stay on established bluff trails",
+      "Seasonal mussel quarantine: California's annual quarantine usually runs May 1–October 31; check CDPH for current or extended advisories"
+    ],
+    "routes": [
+      {
+        "name": "Jean Lauer Trail & Pillar Point Bluff Trail",
+        "miles": 2.2,
+        "color": "#2563eb",
+        "notes": "Loop along Jean Lauer Trail, Pillar Point Bluff Trail, Ross' Cove Trail.",
+        "type": "loop",
+        "trail_type": "loop",
+        "one_way_miles": 1.1,
+        "path": [
+          [37.5104, -122.50237],
+          [37.50726, -122.50281],
+          [37.50343, -122.49822],
+          [37.5078, -122.50528],
+          [37.50942, -122.50422],
+          [37.51378, -122.50788],
+          [37.5142, -122.50663],
+          [37.5104, -122.50237]
+        ]
+      },
+      {
+        "name": "Alternative: Jean Lauer Trail",
+        "miles": 2.1,
+        "color": "#9333ea",
+        "notes": "Out-and-back along Jean Lauer Trail. Starts at a different mapped point from the main route.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.05,
+        "path": [
+          [37.50343, -122.49822],
+          [37.50726, -122.50281],
+          [37.50788, -122.50265],
+          [37.51092, -122.50596],
+          [37.51231, -122.5065],
+          [37.51326, -122.50761],
+          [37.51258, -122.50835],
+          [37.51351, -122.50929]
+        ]
+      }
+    ],
+    "external_link": "https://www.smcgov.org/parks/pillar-point-bluff"
   },
   {
     "id": "purisima-creek-redwoods",
@@ -652,6 +2934,8 @@
     "lat": 37.44957,
     "lng": -122.3496,
     "distance_miles": 4.3,
+    "trail_type": "out-and-back",
+    "one_way_miles": 2.15,
     "elevation_gain_ft": 870,
     "crowd_level": "moderate",
     "access_mode": [
@@ -667,6 +2951,13 @@
       "coyotes",
       "Steller's jays"
     ],
+    "trees": [
+      "Coast Redwood",
+      "Tanoak",
+      "Bigleaf Maple",
+      "Douglas Fir",
+      "Pacific Madrone"
+    ],
     "hazards": [
       "Poison oak along brushy forest edges",
       "Ticks in leaf litter and tall grass — check after hiking",
@@ -680,47 +2971,19 @@
         "notes": "Out-and-back along Harkins Ridge Trail and Craig Britton Trail and North Ridge Trail.",
         "type": "out-and-back",
         "path": [
-          [
-            37.44957,
-            -122.3496
-          ],
-          [
-            37.44803,
-            -122.34515
-          ],
-          [
-            37.4492,
-            -122.34346
-          ],
-          [
-            37.44713,
-            -122.34033
-          ],
-          [
-            37.44288,
-            -122.34328
-          ],
-          [
-            37.44139,
-            -122.3478
-          ],
-          [
-            37.43936,
-            -122.34567
-          ],
-          [
-            37.43796,
-            -122.34558
-          ],
-          [
-            37.43761,
-            -122.34788
-          ],
-          [
-            37.4367,
-            -122.34623
-          ]
-        ]
+          [37.44957, -122.3496],
+          [37.44803, -122.34515],
+          [37.4492, -122.34346],
+          [37.44713, -122.34033],
+          [37.44288, -122.34328],
+          [37.44139, -122.3478],
+          [37.43936, -122.34567],
+          [37.43796, -122.34558],
+          [37.43761, -122.34788],
+          [37.4367, -122.34623]
+        ],
+        "trail_type": "out-and-back",
+        "one_way_miles": 2.15
       },
       {
         "name": "Craig Britton",
@@ -729,47 +2992,19 @@
         "notes": "Out-and-back along Craig Britton Trail. Starts at a different mapped point from the main route.",
         "type": "out-and-back",
         "path": [
-          [
-            37.44135,
-            -122.3498
-          ],
-          [
-            37.44139,
-            -122.3478
-          ],
-          [
-            37.43999,
-            -122.34633
-          ],
-          [
-            37.43928,
-            -122.34717
-          ],
-          [
-            37.43936,
-            -122.34567
-          ],
-          [
-            37.43796,
-            -122.34558
-          ],
-          [
-            37.43765,
-            -122.34783
-          ],
-          [
-            37.43713,
-            -122.34731
-          ],
-          [
-            37.4367,
-            -122.34623
-          ],
-          [
-            37.43791,
-            -122.34374
-          ]
-        ]
+          [37.44135, -122.3498],
+          [37.44139, -122.3478],
+          [37.43999, -122.34633],
+          [37.43928, -122.34717],
+          [37.43936, -122.34567],
+          [37.43796, -122.34558],
+          [37.43765, -122.34783],
+          [37.43713, -122.34731],
+          [37.4367, -122.34623],
+          [37.43791, -122.34374]
+        ],
+        "trail_type": "out-and-back",
+        "one_way_miles": 1
       }
     ],
     "external_link": "https://www.openspace.org/preserves/purisima-creek-redwoods"
@@ -781,6 +3016,8 @@
     "lat": 38.5806,
     "lng": -123.33523,
     "distance_miles": 3.4,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.7,
     "elevation_gain_ft": 260,
     "crowd_level": "low",
     "access_mode": [
@@ -796,6 +3033,13 @@
       "bobcats",
       "sea otters"
     ],
+    "trees": [
+      "Tanoak",
+      "Bishop Pine",
+      "Grand Fir",
+      "Coast Redwood",
+      "Douglas Fir"
+    ],
     "hazards": [
       "Seasonal mussel/shellfish advisory — avoid disturbing tidepool sea life",
       "Sneaker waves — never turn your back on the ocean",
@@ -810,47 +3054,19 @@
         "notes": "Out-and-back along Bluff Trail.",
         "type": "out-and-back",
         "path": [
-          [
-            38.5806,
-            -123.33523
-          ],
-          [
-            38.58126,
-            -123.33398
-          ],
-          [
-            38.58269,
-            -123.33481
-          ],
-          [
-            38.58362,
-            -123.33902
-          ],
-          [
-            38.58932,
-            -123.34333
-          ],
-          [
-            38.59042,
-            -123.34276
-          ],
-          [
-            38.59154,
-            -123.34516
-          ],
-          [
-            38.59251,
-            -123.34459
-          ],
-          [
-            38.59424,
-            -123.34743
-          ],
-          [
-            38.59567,
-            -123.34826
-          ]
-        ]
+          [38.5806, -123.33523],
+          [38.58126, -123.33398],
+          [38.58269, -123.33481],
+          [38.58362, -123.33902],
+          [38.58932, -123.34333],
+          [38.59042, -123.34276],
+          [38.59154, -123.34516],
+          [38.59251, -123.34459],
+          [38.59424, -123.34743],
+          [38.59567, -123.34826]
+        ],
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.7
       },
       {
         "name": "Stump Beach",
@@ -859,50 +3075,524 @@
         "notes": "Out-and-back along Stump Beach Trail. Starts at a different mapped point from the main route.",
         "type": "out-and-back",
         "path": [
-          [
-            38.57966,
-            -123.33311
-          ],
-          [
-            38.57919,
-            -123.33284
-          ],
-          [
-            38.57832,
-            -123.33046
-          ],
-          [
-            38.57835,
-            -123.32993
-          ],
-          [
-            38.57945,
-            -123.32862
-          ],
-          [
-            38.58008,
-            -123.32689
-          ],
-          [
-            38.5813,
-            -123.32678
-          ],
-          [
-            38.58176,
-            -123.32561
-          ],
-          [
-            38.583,
-            -123.32542
-          ],
-          [
-            38.5849,
-            -123.32344
-          ]
-        ]
+          [38.57966, -123.33311],
+          [38.57919, -123.33284],
+          [38.57832, -123.33046],
+          [38.57835, -123.32993],
+          [38.57945, -123.32862],
+          [38.58008, -123.32689],
+          [38.5813, -123.32678],
+          [38.58176, -123.32561],
+          [38.583, -123.32542],
+          [38.5849, -123.32344]
+        ],
+        "trail_type": "out-and-back",
+        "one_way_miles": 0.85
       }
     ],
     "external_link": "https://www.parks.ca.gov/?page_id=453"
+  },
+  {
+    "id": "bothe-napa",
+    "name": "Bothe-Napa Valley State Park – Coyote Peak Trail & Redwood Trail",
+    "region": "NorCal",
+    "lat": 38.55187,
+    "lng": -122.51872,
+    "distance_miles": 3.8,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.9,
+    "elevation_gain_ft": 780,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 4,
+    "content_notes": "Climb from redwood forest toward viewpoints over Napa Valley. Strong combination of shade and scenery, with some poison oak along the way.",
+    "wildlife": [
+      "deer",
+      "wild turkeys",
+      "banana slugs",
+      "Steller's jays"
+    ],
+    "trees": [
+      "Coast Redwood",
+      "Tanoak",
+      "Bigleaf Maple",
+      "Pacific Madrone",
+      "California Buckeye"
+    ],
+    "hazards": [
+      "Poison oak along woodland and creek edges — stay on the trail",
+      "Ticks in grass and leaf litter — check yourself after hiking",
+      "Muddy, slippery trails after rain"
+    ],
+    "routes": [
+      {
+        "name": "Coyote Peak Trail & Redwood Trail",
+        "miles": 3.8,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Coyote Peak Trail, Redwood Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.9,
+        "path": [
+          [38.55187, -122.51872],
+          [38.54621, -122.532],
+          [38.54373, -122.53313],
+          [38.54301, -122.53499],
+          [38.54446, -122.53593],
+          [38.54361, -122.5396],
+          [38.54114, -122.5374],
+          [38.54011, -122.53821]
+        ]
+      },
+      {
+        "name": "Alternative: Redwood Trail & Spring Trail",
+        "miles": 4,
+        "color": "#9333ea",
+        "notes": "Out-and-back along Redwood Trail, Spring Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 2,
+        "path": [
+          [38.55187, -122.51872],
+          [38.54663, -122.53049],
+          [38.5454, -122.53888],
+          [38.54279, -122.54236],
+          [38.54162, -122.54576],
+          [38.54069, -122.545],
+          [38.54012, -122.54647]
+        ]
+      }
+    ],
+    "external_link": "https://www.parks.ca.gov/?page_id=477"
+  },
+  {
+    "id": "jack-london",
+    "name": "Jack London State Historic Park – Trap Trail & Camp Via Trail",
+    "region": "NorCal",
+    "lat": 38.34189,
+    "lng": -122.54567,
+    "distance_miles": 3.6,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.8,
+    "elevation_gain_ft": 1320,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "Wooded trails through the hills above Glen Ellen, with forest scenes and openings toward the valley. Some sections are steep.",
+    "wildlife": [
+      "deer",
+      "wild turkeys",
+      "bobcats",
+      "woodpeckers"
+    ],
+    "trees": [
+      "Coast Redwood",
+      "Pacific Madrone",
+      "Bigleaf Maple",
+      "Black Oak",
+      "California Buckeye"
+    ],
+    "hazards": [
+      "Poison oak along woodland and creek edges — stay on the trail",
+      "Ticks in grass and leaf litter — check yourself after hiking",
+      "Muddy, slippery trails after rain"
+    ],
+    "routes": [
+      {
+        "name": "Trap Trail & Camp Via Trail",
+        "miles": 3.6,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Trap Trail, Camp Via Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.8,
+        "path": [
+          [38.34189, -122.54567],
+          [38.33946, -122.5412],
+          [38.33669, -122.54106],
+          [38.33661, -122.54369],
+          [38.33548, -122.54439],
+          [38.33797, -122.54683],
+          [38.33735, -122.55114],
+          [38.3332, -122.55239]
+        ]
+      }
+    ],
+    "external_link": "https://www.parks.ca.gov/?page_id=478"
+  },
+  {
+    "id": "hood-mountain",
+    "name": "Hood Mountain Regional Park – Lawson Trail & Lower Johnson Ridge Trail",
+    "region": "NorCal",
+    "lat": 38.46218,
+    "lng": -122.57661,
+    "distance_miles": 3.6,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.8,
+    "elevation_gain_ft": 610,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "Quiet oak woodland and hillside views northeast of Santa Rosa. The landscape changes along the route, and summer days can be hot.",
+    "wildlife": [
+      "deer",
+      "wild turkeys",
+      "bobcats",
+      "red-tailed hawks"
+    ],
+    "trees": [
+      "Sargent Cypress",
+      "Tanoak",
+      "Pacific Madrone",
+      "Bigleaf Maple",
+      "California Bay Laurel"
+    ],
+    "hazards": [
+      "Poison oak along woodland and creek edges — stay on the trail",
+      "Ticks in grass and leaf litter — check yourself after hiking",
+      "Muddy, slippery trails after rain"
+    ],
+    "routes": [
+      {
+        "name": "Lawson Trail & Lower Johnson Ridge Trail",
+        "miles": 3.6,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Lawson Trail, Lower Johnson Ridge Trail, Panorama Ranch Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.8,
+        "path": [
+          [38.46218, -122.57661],
+          [38.46055, -122.57362],
+          [38.46183, -122.57232],
+          [38.46005, -122.5729],
+          [38.45998, -122.57478],
+          [38.46071, -122.57184],
+          [38.45867, -122.57176],
+          [38.46179, -122.56422]
+        ]
+      },
+      {
+        "name": "Alternative: Valley View Trail & Panorama Ranch Trail",
+        "miles": 3.6,
+        "color": "#9333ea",
+        "notes": "Out-and-back along Valley View Trail, Panorama Ranch Trail, Pond Trail. Starts at a different mapped point from the main route.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.8,
+        "path": [
+          [38.4566, -122.5712],
+          [38.45705, -122.56532],
+          [38.4586, -122.56557],
+          [38.46065, -122.5615],
+          [38.46196, -122.56184],
+          [38.46229, -122.56584],
+          [38.4634, -122.5659],
+          [38.46628, -122.55911]
+        ]
+      }
+    ],
+    "external_link": "https://parks.sonomacounty.gov/visit/find-a-park/hood-mountain-regional-park-and-preserve"
+  },
+  {
+    "id": "armstrong",
+    "name": "Armstrong Redwoods – East Ridge Trail",
+    "region": "NorCal",
+    "lat": 38.53233,
+    "lng": -123.00239,
+    "distance_miles": 3.3,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.65,
+    "elevation_gain_ft": 820,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 4,
+    "content_notes": "A quieter climb away from the main visitor-area redwood loop, with tall forest and openings along the ridge. Rich shade, but the climb is steady.",
+    "wildlife": [
+      "banana slugs",
+      "deer",
+      "Steller's jays",
+      "black bears"
+    ],
+    "trees": [
+      "Coast Redwood",
+      "Tanoak",
+      "California Bay Laurel",
+      "Bigleaf Maple",
+      "Pacific Madrone"
+    ],
+    "hazards": [
+      "Poison oak along woodland and creek edges — stay on the trail",
+      "Ticks in grass and leaf litter — check yourself after hiking",
+      "Muddy, slippery trails after rain"
+    ],
+    "routes": [
+      {
+        "name": "East Ridge Trail",
+        "miles": 3.3,
+        "color": "#2563eb",
+        "notes": "Out-and-back along East Ridge Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.65,
+        "path": [
+          [38.53233, -123.00239],
+          [38.53376, -123.00323],
+          [38.53454, -123.00197],
+          [38.53326, -123.00075],
+          [38.5356, -122.99899],
+          [38.54028, -123.00058],
+          [38.54698, -122.99786],
+          [38.54978, -122.99866]
+        ]
+      },
+      {
+        "name": "Alternative: East Ridge Trail",
+        "miles": 1.3,
+        "color": "#9333ea",
+        "notes": "Out-and-back along East Ridge Trail. Starts at a different mapped point from the main route.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 0.65,
+        "path": [
+          [38.5436, -122.99906],
+          [38.54028, -123.00058],
+          [38.5394, -123.00028],
+          [38.53861, -123.00046],
+          [38.538, -122.9998],
+          [38.53652, -122.99931],
+          [38.53607, -122.99897],
+          [38.53469, -122.99938]
+        ]
+      }
+    ],
+    "external_link": "https://www.parks.ca.gov/?page_id=450"
+  },
+  {
+    "id": "skyline-wilderness",
+    "name": "Skyline Wilderness Park – Tuteur Loop Trail (Bay Area Ridge Trail) & Chaparral Trail",
+    "region": "NorCal",
+    "lat": 38.25893,
+    "lng": -122.23006,
+    "distance_miles": 3.5,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.75,
+    "elevation_gain_ft": 390,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "A varied route through oak woodland and open hills outside Napa. Changing views along the way; less shade in exposed sections.",
+    "wildlife": [
+      "deer",
+      "wild turkeys",
+      "coyotes",
+      "red-tailed hawks"
+    ],
+    "trees": [
+      "Coast Live Oak",
+      "California Bay Laurel",
+      "California Buckeye",
+      "Oregon Oak",
+      "Coast Redwood"
+    ],
+    "hazards": [
+      "Ticks in tall grass — stay on established trails",
+      "Rattlesnakes on warm, sunny days — give them space",
+      "Poison oak near some woodland and creek edges",
+      "Limited shade and high heat in summer — bring water"
+    ],
+    "routes": [
+      {
+        "name": "Tuteur Loop Trail (Bay Area Ridge Trail) & Chaparral Trail",
+        "miles": 3.5,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Tuteur Loop Trail (Bay Area Ridge Trail), Chaparral Trail, Skyline Trail (Bay Area Ridge Trail).",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.75,
+        "path": [
+          [38.25893, -122.23006],
+          [38.2606, -122.22993],
+          [38.2577, -122.22515],
+          [38.25732, -122.22072],
+          [38.2584, -122.21706],
+          [38.25678, -122.21415],
+          [38.25738, -122.21038],
+          [38.25484, -122.20664]
+        ]
+      }
+    ],
+    "external_link": "https://www.skylinepark.org/"
+  },
+  {
+    "id": "auburn",
+    "name": "Auburn State Recreation Area – Lake Clementine",
+    "region": "NorCal",
+    "lat": 38.94279,
+    "lng": -120.99902,
+    "distance_miles": 3,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.5,
+    "elevation_gain_ft": 540,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 3,
+    "content_notes": "Sierra foothill scenery near Lake Clementine, with pine and oak woodland. Interesting change from Bay Area hikes, but a long drive from Oakland.",
+    "wildlife": [
+      "deer",
+      "wild turkeys",
+      "ospreys",
+      "black bears"
+    ],
+    "trees": [
+      "Pacific Madrone",
+      "California Buckeye",
+      "Foothill Pine",
+      "California Bay Laurel",
+      "Black Oak"
+    ],
+    "hazards": [
+      "Ticks in tall grass — stay on established trails",
+      "Rattlesnakes on warm, sunny days — give them space",
+      "Poison oak near some woodland and creek edges",
+      "Limited shade and high heat in summer — bring water",
+      "Steep slopes above the water — stay on marked trails"
+    ],
+    "routes": [
+      {
+        "name": "Lake Clementine Access Trail & Connector Trail",
+        "miles": 3,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Lake Clementine Access Trail, Connector Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.5,
+        "path": [
+          [38.94279, -120.99902],
+          [38.93918, -120.99853],
+          [38.93943, -121.00183],
+          [38.93621, -121.00397],
+          [38.93529, -121.00343],
+          [38.93734, -121.0089],
+          [38.93633, -121.01275],
+          [38.93504, -121.01249]
+        ]
+      },
+      {
+        "name": "Alternative: Connector Trail",
+        "miles": 4.1,
+        "color": "#9333ea",
+        "notes": "Out-and-back along Connector Trail. Starts at a different mapped point from the main route.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 2.05,
+        "path": [
+          [38.93529, -121.00343],
+          [38.93978, -120.99619],
+          [38.93858, -120.99442],
+          [38.94316, -120.9903],
+          [38.94645, -120.99239],
+          [38.94557, -120.98734],
+          [38.94766, -120.98592]
+        ]
+      }
+    ],
+    "external_link": "https://www.parks.ca.gov/?page_id=502"
+  },
+  {
+    "id": "castle-crags",
+    "name": "Castle Crags State Park – Pacific Crest Trail & Crags Trail",
+    "region": "NorCal",
+    "lat": 41.15956,
+    "lng": -122.30144,
+    "distance_miles": 3.3,
+    "trail_type": "out-and-back",
+    "one_way_miles": 1.65,
+    "elevation_gain_ft": 880,
+    "crowd_level": "low",
+    "access_mode": [
+      "drive"
+    ],
+    "access_notes": "Drive from downtown Oakland. This location is too far to count as a practical walk or everyday bike ride. The marked start may be a trail junction rather than parking; check the official park map.",
+    "content_score": 4,
+    "content_notes": "Conifer forest and views of granite peaks near Mount Shasta. Lots of shade and dramatic scenery, with a demanding amount of climbing.",
+    "wildlife": [
+      "black bears",
+      "deer",
+      "Steller's jays",
+      "chipmunks"
+    ],
+    "trees": [
+      "Tanoak",
+      "Bigleaf Maple",
+      "Black Oak",
+      "Incense Cedar",
+      "Canyon Live Oak"
+    ],
+    "hazards": [
+      "Steep, rocky trail sections",
+      "Snow and ice possible in colder months — check conditions",
+      "Black bears live in the area — store food securely"
+    ],
+    "routes": [
+      {
+        "name": "Pacific Crest Trail & Crags Trail",
+        "miles": 3.3,
+        "color": "#2563eb",
+        "notes": "Out-and-back along Pacific Crest Trail, Crags Trail.",
+        "type": "out-and-back",
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.65,
+        "path": [
+          [41.15956, -122.30144],
+          [41.16133, -122.31023],
+          [41.16376, -122.30938],
+          [41.16401, -122.31021],
+          [41.16095, -122.3133],
+          [41.16019, -122.31255],
+          [41.16159, -122.31509],
+          [41.1598, -122.31884]
+        ]
+      },
+      {
+        "name": "Alternative: Pacific Crest Trail & Crags Trail",
+        "miles": 3.6,
+        "color": "#9333ea",
+        "notes": "Loop along Pacific Crest Trail, Crags Trail. Starts at a different mapped point from the main route.",
+        "type": "loop",
+        "trail_type": "loop",
+        "one_way_miles": 1.8,
+        "path": [
+          [41.16109, -122.30952],
+          [41.16401, -122.31026],
+          [41.1572, -122.32276],
+          [41.15986, -122.32814],
+          [41.1572, -122.32276],
+          [41.16159, -122.31509],
+          [41.15975, -122.30678],
+          [41.16109, -122.30952]
+        ]
+      }
+    ],
+    "external_link": "https://www.parks.ca.gov/?page_id=454"
   },
   {
     "id": "sugarloaf-ridge",
@@ -911,6 +3601,8 @@
     "lat": 38.43453,
     "lng": -122.50836,
     "distance_miles": 4.5,
+    "trail_type": "out-and-back",
+    "one_way_miles": 2.25,
     "elevation_gain_ft": 1120,
     "crowd_level": "low",
     "access_mode": [
@@ -924,6 +3616,13 @@
       "wild turkeys",
       "red-tailed hawks",
       "bobcats"
+    ],
+    "trees": [
+      "California Bay Laurel",
+      "Pacific Madrone",
+      "Coast Live Oak",
+      "Bigleaf Maple",
+      "Douglas Fir"
     ],
     "hazards": [
       "Poison oak along trail edges and under oaks",
@@ -939,47 +3638,19 @@
         "notes": "Out-and-back along Hillside Trail and Vista Trail and Headwaters Trail and Gray Pine Trail.",
         "type": "out-and-back",
         "path": [
-          [
-            38.43453,
-            -122.50836
-          ],
-          [
-            38.43432,
-            -122.50382
-          ],
-          [
-            38.43944,
-            -122.49668
-          ],
-          [
-            38.44581,
-            -122.49662
-          ],
-          [
-            38.44585,
-            -122.49818
-          ],
-          [
-            38.44772,
-            -122.49947
-          ],
-          [
-            38.44789,
-            -122.50154
-          ],
-          [
-            38.44991,
-            -122.50146
-          ],
-          [
-            38.45066,
-            -122.50385
-          ],
-          [
-            38.45257,
-            -122.50489
-          ]
-        ]
+          [38.43453, -122.50836],
+          [38.43432, -122.50382],
+          [38.43944, -122.49668],
+          [38.44581, -122.49662],
+          [38.44585, -122.49818],
+          [38.44772, -122.49947],
+          [38.44789, -122.50154],
+          [38.44991, -122.50146],
+          [38.45066, -122.50385],
+          [38.45257, -122.50489]
+        ],
+        "trail_type": "out-and-back",
+        "one_way_miles": 2.25
       },
       {
         "name": "Meadow & Vista",
@@ -988,47 +3659,19 @@
         "notes": "Out-and-back along Meadow Trail and Vista Trail and Gray Pine Trail. Starts at a different mapped point from the main route.",
         "type": "out-and-back",
         "path": [
-          [
-            38.43848,
-            -122.50843
-          ],
-          [
-            38.4389,
-            -122.50579
-          ],
-          [
-            38.43758,
-            -122.50365
-          ],
-          [
-            38.43714,
-            -122.50167
-          ],
-          [
-            38.43793,
-            -122.50031
-          ],
-          [
-            38.43964,
-            -122.49889
-          ],
-          [
-            38.44,
-            -122.49792
-          ],
-          [
-            38.43966,
-            -122.49715
-          ],
-          [
-            38.44091,
-            -122.49668
-          ],
-          [
-            38.446,
-            -122.49677
-          ]
-        ]
+          [38.43848, -122.50843],
+          [38.4389, -122.50579],
+          [38.43758, -122.50365],
+          [38.43714, -122.50167],
+          [38.43793, -122.50031],
+          [38.43964, -122.49889],
+          [38.44, -122.49792],
+          [38.43966, -122.49715],
+          [38.44091, -122.49668],
+          [38.446, -122.49677]
+        ],
+        "trail_type": "out-and-back",
+        "one_way_miles": 1.25
       }
     ],
     "external_link": "https://www.parks.ca.gov/?page_id=481"

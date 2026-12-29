@@ -221,3 +221,18 @@ select {
 
 /* Keep every hazard bold and easy to spot. */
 .hazard-box li { font-weight: 700; color: #991b1b; }
+
+/* v1.1: search, distance details, and tree learning */
+.search-field { margin-bottom: 14px; }
+.search-field input {
+  width: 100%; border: 1px solid var(--line); border-radius: 10px;
+  background: white; color: var(--ink); padding: 11px 12px; font-size: 14px;
+}
+.card-distances { display: flex; flex-wrap: wrap; gap: 5px 13px; margin-bottom: 6px; font-size: 12px; font-weight: 650; color: var(--green-dark); }
+.route-distances { color: var(--green-dark); font-weight: 600; }
+button.tree-tag { background: #f3efdf; color: #554b22; font-size: 12px; }
+button.tree-tag:hover { background: #e9e2c8; }
+
+@media (max-width: 760px) {
+  .map-legend { bottom: 38px; }
+}

@@ -4,17 +4,28 @@
 
 Built by **William Stalls** · [GitHub repository](https://github.com/potatoface388/Norcal-Hiking-Map)
 
-Explore eight starter trails across the East Bay Hills, the wider Bay Area, the coast, and Northern California. Filter by elevation gain, crowds, access from downtown Oakland, wildlife, and a personal 1–5 content-creation score. Select a trail to see alternative routes, filming notes, wildlife, links to official park pages, and red safety warnings.
+Explore 50 curated trails across local Oakland and Berkeley parks, the East Bay Hills, the wider Bay Area, the coast, and Northern California. Search by name or filter by elevation gain, crowds, access from downtown Oakland, wildlife, trees, and a personal 1–5 content-creation score. Select a trail to see alternative routes, one-way and round-trip distances, filming notes, wildlife, trees, links to official park pages, and red safety warnings.
 
-This is the first version (MVP): a small, working site for testing the design before expanding to around 300 trails.
+Current version: **v1.1**, expanded from the original 8-trail MVP. The longer-term goal is around 300 trails.
+
+| Region | Trails |
+| --- | ---: |
+| Warm Up / Local Parks | 10 |
+| East Bay Hills | 12 |
+| Bay Area | 10 |
+| Coastal | 10 |
+| NorCal | 8 |
 
 ## What it does
 
-- Combines filters and shows matching trails as map pins and sidebar cards.
+- Combines search and filters and shows matching trails as map pins and sidebar cards.
+- Shows one-way and round-trip distances for every route.
+- Lists trees to spot on each trail and links to other trails with the same tree.
 - Highlights the selected trail's routes, with buttons to switch between alternatives.
 - Saves filters, the selected trail, and the selected route in a shareable URL.
 - Works on desktop and mobile.
 - Uses plain HTML, CSS, JavaScript, and [Leaflet](https://leafletjs.com/), with no build step.
+- Includes Vercel Web Analytics to count visits on the deployed site.
 
 ## Why off the beaten path?
 
@@ -24,7 +35,7 @@ I wanted to find hikes beyond the usual tourist spots, like Lands End in San Fra
 
 | File | Purpose |
 | --- | --- |
-| `trails.json` | The trail data: locations, filters, wildlife, hazards, and route coordinates. |
+| `trails.json` | The trail data: locations, distances, filters, wildlife, trees, hazards, and route coordinates. |
 | `index.html` | The page structure: filters, trail list, details, and map. |
 | `styles.css` | The layout, colors, responsive design, and red hazard warnings. |
 | `app.js` | Loads the data, filters trails, draws the map, and updates the URL. |
@@ -41,17 +52,23 @@ I wanted to find hikes beyond the usual tourist spots, like Lands End in San Fra
   "lat": 37.84215,
   "lng": -122.19057,
   "distance_miles": 2.2,
+  "trail_type": "loop",
+  "one_way_miles": 1.1,
   "elevation_gain_ft": 320,
   "crowd_level": "low",
   "access_mode": ["bike", "drive"],
   "content_score": 3,
   "content_notes": "Shady native plants and a few openings toward the hills.",
   "wildlife": ["deer", "banana slugs"],
+  "trees": ["California Bay Laurel", "Pacific Madrone", "Coast Live Oak"],
   "hazards": ["Ticks in tall grass — check ankles after hiking"],
   "routes": [
     {
       "name": "Lower Huckleberry Loop & Upper Huckleberry Loop",
       "miles": 2.2,
+      "type": "loop",
+      "trail_type": "loop",
+      "one_way_miles": 1.1,
       "color": "#2563eb",
       "notes": "A loop through the preserve.",
       "path": [[37.84215, -122.19057], [37.83924, -122.1884]]
@@ -61,7 +78,15 @@ I wanted to find hikes beyond the usual tourist spots, like Lands End in San Fra
 }
 ```
 
-Strings hold categories, numbers allow range filters, and arrays hold multiple tags. The wildlife dropdown is generated from the data, so adding a new animal to a trail also adds it to that dropdown.
+Strings hold categories, numbers allow range filters, and arrays hold multiple tags. The wildlife and tree dropdowns are generated from the data, so adding a new animal or tree to a trail also adds it to the corresponding dropdown.
+
+| Field | Meaning |
+| --- | --- |
+| `distance_miles` | Total round-trip distance of the main route. |
+| `trail_type` | `loop` or `out-and-back`. |
+| `one_way_miles` | Half of the round-trip distance: the distance to the turnaround point on an out-and-back trail, or to the approximate midpoint of a loop. |
+| `trees` | An array of trees found in or around the park. |
+| `routes` | The main route followed by any alternatives. Each route has its own `miles`, `type`, `trail_type`, `one_way_miles`, and coordinate `path`, since an alternative can be a different type of hike. |
 
 To add a trail, copy an existing object in `trails.json`, give it a unique `id`, and fill in its fields. The first route is the main route; the trail-level distance and elevation describe that route.
 
@@ -83,17 +108,25 @@ Replace `https://your-site.vercel.app` with the deployed site's address:
   `https://your-site.vercel.app/?region=East+Bay+Hills&crowd=low&access=bike`
 - Deer sightings and at most 600 feet of elevation gain:  
   `https://your-site.vercel.app/?max_elevation=600&wildlife=deer`
+- Local parks reachable on foot:  
+  `https://your-site.vercel.app/?region=warm-up&access=walk`
+- Trails with coast redwoods:  
+  `https://your-site.vercel.app/?tree=Coast+Redwood`
+- Search for trails:  
+  `https://your-site.vercel.app/?q=redwood`
 - A specific trail and its second route:  
   `https://your-site.vercel.app/?trail=huckleberry-botanic&route=1`
 
 | Parameter | Values |
 | --- | --- |
-| `region` | `East Bay Hills`, `Bay Area`, `Coastal`, `NorCal` |
+| `region` | `Warm Up / Local Parks`, `East Bay Hills`, `Bay Area`, `Coastal`, `NorCal` |
 | `max_elevation` | Maximum elevation gain in feet |
 | `crowd` | `low`, `moderate`, `busy` |
 | `access` | `walk`, `bike`, `drive`, starting from downtown Oakland |
 | `min_content` | Minimum content score, 1–5 |
 | `wildlife` | An animal listed in the wildlife data |
+| `tree` | A tree listed in the trees data |
+| `q` | Search text matching trail names, regions, routes, trees, or wildlife |
 | `trail` | A trail's `id` |
 | `route` | `0` for the first route, `1` for the second; omit to show both |
 
@@ -121,9 +154,11 @@ Then open [http://localhost:8000](http://localhost:8000). Use a server rather th
 
 Routes are simplified from [OpenStreetMap](https://www.openstreetmap.org/copyright) trail data. Distances are measured from those mapped routes, and elevation gains are estimates from sampled elevation data. Some marked starting points are trail junctions rather than parking lots. These lines are for exploring and planning only; use the linked official park maps for navigation.
 
-Wildlife, access, crowds, and content scores are estimates for the MVP and may change after field visits. None of the current trails is within practical walking distance of downtown Oakland, so the Walk filter is empty for this starter set; it is ready for closer trails added later.
+Tree lists use species recorded in or near each park on [iNaturalist](https://www.inaturalist.org/). They are a starting point for learning, not a complete survey of every tree along a route.
 
-Hazard information is general guidance, not a live alert feed. Purisima Creek Redwoods is an inland coastal-range forest rather than a shoreline hike, so its warnings focus on forest hazards. Check the [California Department of Public Health mussel advisory](https://cdph.ca.gov/ceh/drsem/emb/shellfish/annual-mussel-quarantine/) and official park pages before heading out.
+Wildlife, trees, access, crowds, and content scores are estimates and may change after field visits. Access describes getting to the park from downtown Oakland; some local parks marked as walkable are longer uphill walks, which is explained in their details.
+
+Hazard information is general guidance, not a live alert feed. Some popular local places, including Lake Merritt, are included because they are easy warm-ups close to home; the rest of the collection still focuses on quieter trails. Purisima Creek Redwoods is an inland coastal-range forest rather than a shoreline hike, so its warnings focus on forest hazards. Check the [California Department of Public Health mussel advisory](https://cdph.ca.gov/ceh/drsem/emb/shellfish/annual-mussel-quarantine/) and official park pages before heading out.
 
 ## Build Log & Thought Process
 
@@ -150,6 +185,20 @@ I originally thought about doing this without downloading a code editor. I don't
 - **URL query parameters:** I used the SF Startups Map for inspiration. When its URL has `?hiring=1`, that changes what's showing. On my map, something like `?region=Coastal&min_content=3` does the same thing, and I can send that link to someone so they see my filtered view.
 - **How the site fits together:** The data lives in `trails.json`, HTML sets up the page, CSS makes it look how I want, and JavaScript handles the interactions. GitHub holds the files, and Vercel is where I'll put the site online.
 
+### v1.1 — Closer parks, distances, trees, and 50 trails
+
+Once I put the first version online, I really liked it. I connected GitHub to Vercel so my changes can deploy automatically, and I learned what npm and the analytics scripts were doing. This made me feel like I could actually build things.
+
+Looking at the first 8 trails, though, everything felt too far away. I know there are closer hikes around me, so I added a **Warm Up / Local Parks** section with places in Oakland and nearby Berkeley and Piedmont. Now I can use the Walk filter for a quick hike without always having to drive.
+
+When I looked at Huckleberry, I could only see the round-trip distance. I wanted to know the one-way distance too, so both are shown now. For loops, the one-way number means roughly halfway around.
+
+I've also been getting interested in learning about trees. I added **Trees to Spot** next to wildlife, plus a tree filter, so I can pick a hike and know what trees to look for along the way.
+
+At first we were going to add just 4 local trails, but I wanted something I could actually use, so I ended up scaling from the 8-trail MVP to **50 curated trails**. I'm still keeping the focus on off-the-beaten-path hikes, with a few close-to-home warm-ups mixed in. With more trails, I added a search box so I can find one quickly. Starting small was still the right call because I could see what worked before adding all this data.
+
+I decided to ship this as v1.1 before adding everything else. Downloading routes as GPX files and using live GPS can wait until v1.2. GPS sounded a little complicated to me, and this way I can learn one layer at a time. It also gives me a real commit history on GitHub that shows how the project changed, which is good for recruiters to see.
+
 ### What I want to try next
 
-Test the filters, adjust the content scores after trying some of these trails, and check how easy it is to switch between routes. After that, I'll add more trails and keep the data consistent.
+Test all 50 trails, adjust the content scores after trying some of them, and check which trees I actually spot. For v1.2, I want to add downloadable GPX routes and a live GPS button that shows where I am. Later, I'll keep adding more off-the-beaten-path trails toward around 300.

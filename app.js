@@ -12,6 +12,7 @@
 const $ = (id) => document.getElementById(id);
 
 const REGIONS = {
+  "Warm Up / Local Parks": { color: "#b8326f", slug: "warm-up" },
   "East Bay Hills": { color: "#1d7a55", slug: "east-bay-hills" },
   "Bay Area": { color: "#2563a8", slug: "bay-area" },
   "Coastal": { color: "#d06a24", slug: "coastal" },
@@ -33,7 +34,9 @@ const DEFAULT_FILTERS = {
   crowd: "",
   access: "",
   min_content: "",
-  wildlife: ""
+  wildlife: "",
+  tree: "",
+  q: ""
 };
 
 const state = {
@@ -81,6 +84,27 @@ function isCoastalTrail(trail) {
   return trail.hazards.some((hazard) => /mussel|shellfish/i.test(hazard));
 }
 
+function formatMiles(miles) {
+  return String(Number(Number(miles).toFixed(2)));
+}
+
+// Loops have no separate return trail, so their one-way value is the distance to the midpoint.
+function distanceInfo(item) {
+  const route = item.routes ? item.routes[0] : item;
+  const total = item.routes ? item.distance_miles : item.miles;
+  const type = item.trail_type || route.type || "out-and-back";
+  const oneWay = typeof item.one_way_miles === "number" ? item.one_way_miles : total / 2;
+  return { total, type, oneWay, loop: type === "loop" };
+}
+
+function distanceSummary(item) {
+  const d = distanceInfo(item);
+  if (d.loop) {
+    return "One-way to midpoint: " + formatMiles(d.oneWay) + " mi · Round-trip loop: " + formatMiles(d.total) + " mi";
+  }
+  return "One-way: " + formatMiles(d.oneWay) + " mi · Round-trip: " + formatMiles(d.total) + " mi";
+}
+
 /* ---------- URL query parameters ---------- */
 
 // Read a URL such as ?region=Coastal&min_content=4&access=bike.
@@ -116,6 +140,12 @@ function readURL() {
   const wildlife = (params.get("wildlife") || "").toLowerCase();
   const matchedWildlife = allWildlife().find((animal) => animal.toLowerCase() === wildlife);
   if (matchedWildlife) filters.wildlife = matchedWildlife;
+
+  const tree = (params.get("tree") || "").toLowerCase();
+  const matchedTree = allTrees().find((name) => name.toLowerCase() === tree);
+  if (matchedTree) filters.tree = matchedTree;
+
+  filters.q = params.get("q") || "";
 
   state.filters = filters;
   state.routeChoice = "all";
@@ -157,7 +187,22 @@ function matchesFilters(trail) {
   if (f.access && !trail.access_mode.includes(f.access)) return false;
   if (f.min_content && trail.content_score < Number(f.min_content)) return false;
   if (f.wildlife && !trail.wildlife.includes(f.wildlife)) return false;
+  if (f.tree && !(trail.trees || []).includes(f.tree)) return false;
+  if (f.q.trim()) {
+    const text = normalizeSearch([
+      trail.name, trail.region, trail.id, trail.trail_type,
+      trail.content_notes, trail.access_notes,
+      ...(trail.trees || []), ...trail.wildlife,
+      ...trail.routes.map((route) => route.name)
+    ].join(" "));
+    // Every word must appear somewhere in this trail's information.
+    if (!normalizeSearch(f.q).split(/\s+/).filter(Boolean).every((word) => text.includes(word))) return false;
+  }
   return true;
+}
+
+function normalizeSearch(text) {
+  return String(text || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 }
 
 function visibleTrails() {
@@ -167,6 +212,11 @@ function visibleTrails() {
 function allWildlife() {
   // A Set removes duplicate animal names across all trails.
   return [...new Set(state.trails.flatMap((trail) => trail.wildlife))]
+    .sort((a, b) => a.localeCompare(b));
+}
+
+function allTrees() {
+  return [...new Set(state.trails.flatMap((trail) => trail.trees || []))]
     .sort((a, b) => a.localeCompare(b));
 }
 
@@ -207,6 +257,8 @@ function syncControls() {
   $("elevation-filter").setAttribute("aria-valuetext", elevationText);
   $("content-filter").value = f.min_content;
   $("wildlife-filter").value = f.wildlife;
+  $("tree-filter").value = f.tree;
+  if ($("search-filter").value !== f.q) $("search-filter").value = f.q;
 
   const count = Object.values(f).filter((value) => value !== "").length;
   $("filter-count").textContent = String(count);
@@ -261,7 +313,7 @@ function showMapError(message) {
 }
 
 function tooltipText(trail, route) {
-  return el("span", "", route.name + " · " + route.miles + " mi");
+  return el("span", "", route.name + " · " + distanceSummary(route));
 }
 
 function addEndpoint(point, label, description, color) {
@@ -408,9 +460,9 @@ function renderList() {
     const empty = el("div", "empty");
     empty.append(el("strong", "", "No trails match these filters."));
     if (state.filters.access === "walk") {
-      empty.append(el("p", "", "None of the current trails are within a practical walking distance of downtown Oakland. Try Bike for the East Bay Hills, or reset the filters."));
+      empty.append(el("p", "", "No walkable trails match all of your current filters. Remove another filter or choose Warm Up / Local Parks."));
     } else {
-      empty.append(el("p", "", "Try removing a filter or increasing the maximum elevation gain."));
+      empty.append(el("p", "", "Try a different search, remove a filter, or increase the maximum elevation gain."));
     }
     const reset = el("button", "button secondary", "Reset Filters");
     reset.type = "button";
@@ -431,9 +483,16 @@ function renderList() {
     region.append(el("span", "dot"), document.createTextNode(trail.region));
     top.append(region, el("span", "score", "Content " + trail.content_score + "/5"));
 
+    const d = distanceInfo(trail);
+    const distances = el("div", "card-distances");
+    distances.append(
+      el("span", "", (d.loop ? "One-way (midpoint) " : "One-way ") + formatMiles(d.oneWay) + " mi"),
+      el("span", "", (d.loop ? "Round-trip (loop) " : "Round-trip ") + formatMiles(d.total) + " mi")
+    );
+
     const stats = el("div", "card-stats");
     stats.append(
-      el("span", "", trail.distance_miles + " mi"),
+      el("span", "", d.loop ? "Loop" : "Out and back"),
       el("span", "", "↑ " + trail.elevation_gain_ft.toLocaleString("en-US") + " ft"),
       el("span", "", capitalize(trail.crowd_level) + " crowds")
     );
@@ -445,7 +504,7 @@ function renderList() {
         trail.hazards.length ? "⚠ " + trail.hazards.length + " safety notes" : "View trail →")
     );
 
-    card.append(top, el("span", "card-title", trail.name), stats, bottom);
+    card.append(top, el("span", "card-title", trail.name), distances, stats, bottom);
     card.addEventListener("click", () => selectTrail(trail.id));
     list.append(card);
   }
@@ -487,7 +546,8 @@ function renderDetail(trail) {
 
   const stats = el("dl", "stats");
   for (const [label, value] of [
-    ["Round-trip distance", trail.distance_miles + " miles"],
+    [distanceInfo(trail).loop ? "One-way to loop midpoint" : "One-way distance", formatMiles(distanceInfo(trail).oneWay) + " miles"],
+    [distanceInfo(trail).loop ? "Round-trip (full loop)" : "Round-trip distance", formatMiles(trail.distance_miles) + " miles"],
     ["Elevation gain", trail.elevation_gain_ft.toLocaleString("en-US") + " ft"],
     ["Typical crowds", capitalize(trail.crowd_level)],
     ["Access from Oakland", trail.access_mode.map(capitalize).join(", ")]
@@ -498,6 +558,9 @@ function renderDetail(trail) {
   }
 
   panel.append(nav, region, heading, stats);
+  panel.append(el("p", "small-note", distanceInfo(trail).loop
+    ? "Loop trail: you return to the start by a different path. The one-way number is halfway around the loop."
+    : "Out-and-back trail: hike to the turnaround point, then return the same way."));
   if (trail.access_notes) panel.append(el("p", "small-note", trail.access_notes));
 
   // Red safety box: show every hazard stored for this trail.
@@ -544,7 +607,8 @@ function renderDetail(trail) {
       swatch.style.background = routeColor(route);
       body.append(
         el("span", "route-name", route.name),
-        el("span", "route-meta", route.miles + " mi · " + (route.type === "loop" ? "Loop" : "Out and back")),
+        el("span", "route-meta", route.type === "loop" ? "Loop (" + formatMiles(route.miles) + " mi total)" : "Out and back"),
+        el("span", "route-meta route-distances", distanceSummary(route)),
         el("span", "route-notes", route.notes)
       );
     } else {
@@ -598,6 +662,23 @@ function renderDetail(trail) {
   wildlife.append(el("p", "small-note", "Sightings vary by season and are never guaranteed."));
   panel.append(wildlife);
 
+  const trees = detailSection("Trees to spot");
+  for (const tree of trail.trees || []) {
+    const button = el("button", "tag tree-tag", tree);
+    button.type = "button";
+    button.title = "Show trails where you may find " + tree;
+    button.setAttribute("aria-label", "Show trails with " + tree);
+    button.addEventListener("click", () => {
+      state.selectedId = "";
+      state.routeChoice = "all";
+      setFilter("tree", tree);
+      scrollSidebarToTop();
+    });
+    trees.append(button);
+  }
+  trees.append(el("p", "small-note", "Trees found in or around this park; exact species vary along the trail. Select a tree to find other trails where it grows."));
+  panel.append(trees);
+
   panel.append(externalLink(trail.external_link, "Visit official park page ↗", "button primary official-link"));
 }
 
@@ -610,7 +691,7 @@ function render() {
   if (selected) renderDetail(selected);
   else $("detail-view").replaceChildren();
   renderMap();
-  document.title = (selected ? selected.name + " | " : "") + "NorCal Hiking Map | William Stalls";
+  document.title = (selected ? selected.name + " | " : "") + "NorCal Hiking Map";
 }
 
 function scrollSidebarToTop() {
@@ -712,7 +793,24 @@ function connectControls() {
   });
   $("content-filter").addEventListener("change", (event) => setFilter("min_content", event.target.value));
   $("wildlife-filter").addEventListener("change", (event) => setFilter("wildlife", event.target.value));
-  $("reset-filters").addEventListener("click", resetFilters);
+  $("tree-filter").addEventListener("change", (event) => setFilter("tree", event.target.value));
+
+  let searchTimer;
+  $("search-filter").addEventListener("input", (event) => {
+    clearTimeout(searchTimer);
+    state.filters.q = event.target.value;
+    writeURL();
+    render();
+    // Wait until typing pauses before moving the map.
+    searchTimer = setTimeout(fitToCurrentView, 350);
+  });
+  $("reset-filters").addEventListener("click", () => {
+    clearTimeout(searchTimer);
+    resetFilters();
+  });
+  document.getElementById("trail-list").addEventListener("click", (event) => {
+    if (event.target.closest(".empty button")) clearTimeout(searchTimer);
+  });
 
   for (const button of $("browse-view").querySelectorAll(".share-button")) {
     button.addEventListener("click", () => copyShareLink(button));
@@ -723,6 +821,11 @@ function connectControls() {
     const option = el("option", "", capitalize(animal));
     option.value = animal;
     $("wildlife-filter").append(option);
+  }
+  for (const tree of allTrees()) {
+    const option = el("option", "", tree);
+    option.value = tree;
+    $("tree-filter").append(option);
   }
   renderRubric(document.querySelector(".rubric-list"));
 
